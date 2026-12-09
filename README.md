@@ -131,6 +131,7 @@ Filter interactively on the [web page](https://m1hawk.github.io/awesome-perp-dex
 | **[Pear Protocol](https://pear.garden)** | `Pro Terminal` | Hyperliquid, GMX, SYMMIO | Simultaneous long/short pair trading and sector basket execution (`+0.06%` fee) |
 | **[Tealstreet](https://tealstreet.io)** | `Pro Terminal` | Hyperliquid, dYdX, CEXs | Customizable hotkey and multi-account futures terminal |
 | **[Bullpen](https://bullpen.fi)** | `Pro Terminal`, `Mobile` | Hyperliquid, On-Chain Spot | Web and mobile terminal combining on-chain spot tokens with Hyperliquid perps |
+| **[Vesper by SypherScore](https://sypherscore.com/vesper)** | `Agent Trading` | Hyperliquid HIP-3, Lighter RH, QFEX, Ondo Perps, Imperial, PopDEX, RISEx, TxFlow | Non-custodial browser market-making and delta-neutral bot with live cost-per-$1M (CPM) tracking and $0/mo subscription |
 | **[Dexly](https://dexly.trade)** | `Pro Terminal` | Hyperliquid | Lightweight web frontend routed to Hyperliquid (`+0.05%` fee) |
 | **[Hyperdash](https://hyperdash.com)** | `Copy Trading`, `Pro Terminal` | Hyperliquid | Tracks profitable Hyperliquid wallets, open positions, and direct copy trading (`+0.05%` fee) |
 | **[Copin.io](https://app.copin.io)** | `Copy Trading`, `Aggregator` | Hyperliquid, GMX, dYdX, Kwenta | Analyzes trader win rates across multiple perp DEXs and mirrors positions automatically |
