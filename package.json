@@ -1,7 +1,7 @@
 {
   "name": "awesome-perp-dex",
-  "version": "1.0.0",
-  "description": "Curated directory of decentralized perpetual exchanges (primary liquidity venues vs. builder-code terminals), RWA stock perps, analytics dashboards, and zero-key CLI market data tools.",
+  "version": "2.0.0",
+  "description": "Curated multilingual directory of decentralized perpetual exchanges (Layer 1 primary liquidity venues with exact fees & 30d volume vs. 34 tagged Layer 2 trading terminals), terminal profitability rankings, RWA stock perps, and zero-key CLI market data tools.",
   "type": "module",
   "license": "MIT",
   "engines": {
@@ -12,6 +12,7 @@
     "slippage": "node tools/check-slippage.mjs",
     "stocks": "node tools/scan-rwa-stocks.mjs",
     "venues": "node tools/compare-venues.mjs",
+    "ranking": "node tools/compare-venues.mjs --ranking",
     "builder-fee": "node tools/check-builder-fee.mjs"
   },
   "keywords": [
@@ -22,6 +23,9 @@
     "lighter",
     "orderbook",
     "rwa",
+    "trading-terminals",
+    "copy-trading",
+    "agent-trading",
     "trading-tools"
   ]
 }

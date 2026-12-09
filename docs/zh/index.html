@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Awesome Perp DEX — 永续合约 DEX 精确费率、30天交易量、终端盈利用户排行与开源 CLI</title>
+    <meta name="description" content="开源去中心化永续合约目录：覆盖 16 个底层协议的精确挂单/吃单费率与近 30 天交易量、26 个交易终端盈利用户比例排行、34 个多标签交易终端及零 Key 实时行情 CLI 工具。" />
+    <link rel="canonical" href="https://m1hawk.github.io/awesome-perp-dex/zh/" />
+    <link rel="alternate" hreflang="en" href="https://m1hawk.github.io/awesome-perp-dex/" />
+    <link rel="alternate" hreflang="zh-CN" href="https://m1hawk.github.io/awesome-perp-dex/zh/" />
+    <link rel="alternate" hreflang="ko" href="https://m1hawk.github.io/awesome-perp-dex/ko/" />
+    <link rel="alternate" hreflang="x-default" href="https://m1hawk.github.io/awesome-perp-dex/" />
+    <style>
+      :root {
+        --bg: #f6f8f7;
+        --surface: #ffffff;
+        --ink: #0f1715;
+        --muted: #4b5a55;
+        --line: #dbe3df;
+        --accent: #0d7a62;
+        --accent-soft: #e6f4f0;
+        --code-bg: #0b1613;
+        --code-fg: #e2f3ec;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, "Noto Sans SC", "Noto Sans KR", sans-serif;
+        background: var(--bg);
+        color: var(--ink);
+        line-height: 1.6;
+      }
+      .wrap {
+        max-width: 1080px;
+        margin: 0 auto;
+        padding: 2rem 1.25rem 4rem;
+      }
+      header {
+        border-bottom: 1px solid var(--line);
+        padding-bottom: 1.5rem;
+        margin-bottom: 2rem;
+      }
+      .top-bar {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        gap: 0.75rem;
+        margin-bottom: 0.75rem;
+      }
+      .lang-switch {
+        display: inline-flex;
+        gap: 0.35rem;
+        background: var(--surface);
+        padding: 0.25rem;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+      }
+      .lang-pill {
+        padding: 0.28rem 0.65rem;
+        border-radius: 6px;
+        text-decoration: none;
+        font-size: 0.84rem;
+        font-weight: 600;
+        color: var(--muted);
+      }
+      .lang-pill:hover { color: var(--accent); }
+      .lang-pill.active {
+        background: var(--accent);
+        color: #ffffff;
+      }
+      h1 {
+        margin: 0;
+        font-size: clamp(1.85rem, 3.6vw, 2.45rem);
+        letter-spacing: -0.02em;
+      }
+      .lead {
+        margin: 0.4rem 0 1rem;
+        color: var(--muted);
+        max-width: 78ch;
+      }
+      .pills {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.55rem;
+      }
+      .pill {
+        display: inline-block;
+        padding: 0.35rem 0.72rem;
+        border-radius: 6px;
+        border: 1px solid var(--line);
+        background: var(--surface);
+        color: var(--ink);
+        text-decoration: none;
+        font-size: 0.85rem;
+        font-weight: 600;
+      }
+      .pill:hover { border-color: var(--accent); color: var(--accent); }
+      h2 {
+        margin: 2.5rem 0 0.7rem;
+        font-size: 1.35rem;
+        border-bottom: 1px solid var(--line);
+        padding-bottom: 0.35rem;
+      }
+      h3 { margin: 1.4rem 0 0.5rem; font-size: 1.03rem; }
+      a { color: var(--accent); }
+      .callout {
+        background: var(--accent-soft);
+        border-left: 3px solid var(--accent);
+        padding: 0.85rem 1rem;
+        border-radius: 0 8px 8px 0;
+        font-size: 0.9rem;
+        margin: 0.85rem 0 1rem;
+      }
+      .table-wrap {
+        overflow-x: auto;
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        margin: 0.9rem 0 1.4rem;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 0.86rem;
+      }
+      th, td {
+        text-align: left;
+        padding: 0.62rem 0.72rem;
+        border-bottom: 1px solid #eef2f0;
+        vertical-align: middle;
+      }
+      th {
+        background: #eff4f2;
+        font-size: 0.74rem;
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+        color: var(--muted);
+        white-space: nowrap;
+      }
+      tr:last-child td { border-bottom: none; }
+      .num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+      .vol-badge {
+        display: inline-block;
+        padding: 0.16rem 0.48rem;
+        border-radius: 5px;
+        background: var(--accent-soft);
+        color: #095847;
+        font-weight: 700;
+        font-variant-numeric: tabular-nums;
+      }
+      .fee-code {
+        font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+        font-size: 0.82rem;
+        white-space: nowrap;
+      }
+      .sub-note {
+        display: block;
+        font-size: 0.77rem;
+        color: var(--muted);
+        margin-top: 0.15rem;
+      }
+      .bar-cell { min-width: 130px; }
+      .bar-row {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+      }
+      .bar-track {
+        flex: 1;
+        height: 8px;
+        background: #e6ece9;
+        border-radius: 99px;
+        overflow: hidden;
+      }
+      .bar-fill {
+        height: 100%;
+        background: var(--accent);
+        border-radius: 99px;
+      }
+      .bar-val {
+        font-weight: 700;
+        min-width: 2.6rem;
+        font-variant-numeric: tabular-nums;
+      }
+      .tag {
+        display: inline-block;
+        padding: 0.14rem 0.45rem;
+        margin: 0.1rem 0.22rem 0.1rem 0;
+        border-radius: 99px;
+        font-size: 0.74rem;
+        font-weight: 600;
+        background: #eef3f1;
+        color: #213731;
+        white-space: nowrap;
+      }
+      .filter-bar {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.45rem;
+        margin: 0.85rem 0 0.5rem;
+      }
+      .filter-btn {
+        cursor: pointer;
+        border: 1px solid var(--line);
+        background: var(--surface);
+        color: var(--ink);
+        padding: 0.34rem 0.72rem;
+        border-radius: 99px;
+        font-size: 0.82rem;
+        font-weight: 600;
+        transition: all 0.12s ease;
+      }
+      .filter-btn:hover { border-color: var(--accent); color: var(--accent); }
+      .filter-btn.active {
+        background: var(--accent);
+        border-color: var(--accent);
+        color: #ffffff;
+      }
+      .filter-meta {
+        font-size: 0.82rem;
+        color: var(--muted);
+        margin: 0.3rem 0 0.4rem;
+      }
+      pre {
+        background: var(--code-bg);
+        color: var(--code-fg);
+        padding: 1rem 1.15rem;
+        border-radius: 8px;
+        overflow-x: auto;
+        font-size: 0.84rem;
+      }
+      ul { padding-left: 1.25rem; }
+      li { margin-bottom: 0.45rem; }
+      footer {
+        margin-top: 3rem;
+        padding-top: 1.25rem;
+        border-top: 1px solid var(--line);
+        font-size: 0.85rem;
+        color: var(--muted);
+      }
+</style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <div class="top-bar">
+          <h1>Awesome Perp DEX</h1>
+          <nav class="lang-switch" aria-label="Language switcher">
+            <a class="lang-pill" href="../">English</a>
+            <a class="lang-pill active" href="./">简体中文</a>
+            <a class="lang-pill" href="../ko/">한국어</a>
+          </nav>
+        </div>
+        <p class="lead">开源去中心化永续合约（Perp DEX）精选目录与零 API Key 实时行情工具包。严格分离 <strong>Layer 1 原生流动性底层协议</strong>（精确基础费率与近 30 天交易量）与 <strong>34 个多标签 Layer 2 交易终端</strong>，并附链上实测的<strong>交易终端盈利用户比例排行榜</strong>。</p>
+        <div class="pills">
+          <a class="pill" href="https://github.com/m1hawk/awesome-perp-dex/blob/main/README.zh-CN.md" target="_blank" rel="noopener">GitHub 仓库</a>
+          <a class="pill" href="https://github.com/m1hawk/awesome-perp-dex/tree/main/tools" target="_blank" rel="noopener">CLI 行情工具</a>
+          <a class="pill" href="https://github.com/m1hawk/awesome-perp-dex/blob/main/data/venues.json" target="_blank" rel="noopener">venues.json</a>
+          <a class="pill" href="https://github.com/m1hawk/awesome-perp-dex/blob/main/data/terminals.json" target="_blank" rel="noopener">terminals.json</a>
+          <a class="pill" href="https://github.com/m1hawk/awesome-perp-dex/blob/main/data/terminal-profitability-ranking.json" target="_blank" rel="noopener">ranking.json</a>
+        </div>
+      </header>
+
+      <main>
+        <section id="layer1">
+          <h2>1. Layer 1 原生流动性底层协议（精确费率与近 30 天交易量）</h2>
+          <p>16 个独立撮合引擎、流动性资金池与无头共享订单簿协议，按 <a href="https://defillama.com/perps" target="_blank" rel="noopener">DefiLlama Perps</a> 近 30 天滚动交易量从高到低排序（快照日期：2026-12-09）。费率为各协议官方基础档位（Tier 0 / Tier 1），不含第三方前端加价。</p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>协议</th>
+                  <th>架构类型</th>
+                  <th>挂单 (Maker)</th>
+                  <th>吃单 (Taker)</th>
+                  <th>近 30 天交易量</th>
+                  <th>结算网络与 RWA 支持</th>
+                  <th>文档</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td><a href="https://app.hyperliquid.xyz" target="_blank" rel="noopener"><strong>Hyperliquid</strong></a><span class="sub-note">Tier 0 base ($0 gas); HIP-3 Growth Mode ~0.0045%–0.0090% taker</span></td><td>App-Chain CLOB</td><td class="fee-code">0.0150%</td><td class="fee-code">0.0450%</td><td><span class="vol-badge">$345.24B</span></td><td>Hyperliquid L1 (Arbitrum USDC)<span class="sub-note">Yes — HIP-3 deployers (180+ stock, index, commodity &amp; pre-IPO perps)</span></td><td><a href="https://hyperliquid.gitbook.io/hyperliquid-docs" target="_blank" rel="noopener">文档</a></td></tr><tr><td><a href="https://app.lighter.xyz" target="_blank" rel="noopener"><strong>Lighter</strong></a><span class="sub-note">Standard account (300ms taker delay; 0.0100% TWAP/RFQ); Premium: 0.0040% / 0.0280%</span></td><td>ZK-Rollup CLOB</td><td class="fee-code">0.0000%</td><td class="fee-code">0.0000%</td><td><span class="vol-badge">$88.95B</span></td><td>Ethereum ZK-Rollup (USDC)<span class="sub-note">Select equities, indices, commodities &amp; FX perps</span></td><td><a href="https://docs.lighter.xyz" target="_blank" rel="noopener">文档</a></td></tr><tr><td><a href="https://omni.variational.io" target="_blank" rel="noopener"><strong>Variational (Omni)</strong></a><span class="sub-note">0% explicit fee (execution cost embedded in bilateral OLP RFQ spread)</span></td><td>RFQ Liquidity</td><td class="fee-code">0.0000%</td><td class="fee-code">0.0000%</td><td><span class="vol-badge">$67.44B</span></td><td>Arbitrum One (USDC)<span class="sub-note">Long-tail crypto &amp; select RWA markets</span></td><td><a href="https://docs.variational.io" target="_blank" rel="noopener">文档</a></td></tr><tr><td><a href="https://www.asterdex.com" target="_blank" rel="noopener"><strong>Aster</strong></a><span class="sub-note">Pro Mode majors (Group B alts: 0% / 0.1000%; RWA perps: 0% / 0.0125%)</span></td><td>Multi-Chain CLOB</td><td class="fee-code">0.0000%</td><td class="fee-code">0.0400%</td><td><span class="vol-badge">$63.29B</span></td><td>BNB Chain / Ethereum / Arbitrum / Solana<span class="sub-note">Crypto + stock/RWA perpetuals</span></td><td><a href="https://docs.asterdex.com" target="_blank" rel="noopener">文档</a></td></tr><tr><td><a href="https://pro.edgex.exchange" target="_blank" rel="noopener"><strong>edgeX</strong></a><span class="sub-note">Base non-VIP schedule (0.0120%–0.0150% maker / 0.0380% taker; VIP discounts)</span></td><td>ZK-Rollup CLOB</td><td class="fee-code">0.0120%</td><td class="fee-code">0.0380%</td><td><span class="vol-badge">$25.11B</span></td><td>Ethereum L2 ZK (StarkEx / EDGE)<span class="sub-note">Crypto &amp; select equity/commodity markets</span></td><td><a href="https://edgex-1.gitbook.io/edgex-documentation" target="_blank" rel="noopener">文档</a></td></tr><tr><td><a href="https://grvt.io" target="_blank" rel="noopener"><strong>GRVT</strong></a><span class="sub-note">Level 1 base includes 0.01 bp maker rebate (scales to -0.0030% / 0.0240%)</span></td><td>ZK Validium CLOB</td><td class="fee-code">-0.0001%</td><td class="fee-code">0.0450%</td><td><span class="vol-badge">$15.26B</span></td><td>ZKsync Validium (Ethereum L2)<span class="sub-note">Crypto &amp; select commodity perpetuals</span></td><td><a href="https://help.grvt.io" target="_blank" rel="noopener">文档</a></td></tr><tr><td><a href="https://app.gmx.io" target="_blank" rel="noopener"><strong>GMX v2</strong></a><span class="sub-note">0.0400% balance-improving / 0.0600% balance-worsening open &amp; close + dynamic borrow/impact</span></td><td>Oracle / Pool</td><td class="fee-code">0.0400%</td><td class="fee-code">0.0600%</td><td><span class="vol-badge">$13.43B</span></td><td>Arbitrum / Avalanche / Solana<span class="sub-note">Crypto majors &amp; synthetic pools</span></td><td><a href="https://docs.gmx.io" target="_blank" rel="noopener">文档</a></td></tr><tr><td><a href="https://omni.apex.exchange" target="_blank" rel="noopener"><strong>ApeX Protocol (Omni)</strong></a><span class="sub-note">Base Omni CLOB tier ($0 execution gas; VIP tiers down to 0% maker)</span></td><td>Modular ZK CLOB</td><td class="fee-code">0.0200%</td><td class="fee-code">0.0500%</td><td><span class="vol-badge">$12.02B</span></td><td>Arbitrum / BNB / Ethereum / Mantle<span class="sub-note">Crypto perpetuals</span></td><td><a href="https://apex-pro.gitbook.io" target="_blank" rel="noopener">文档</a></td></tr><tr><td><a href="https://jup.ag/perps" target="_blank" rel="noopener"><strong>Jupiter Perps</strong></a><span class="sub-note">0.0600% flat base open/close fee + dynamic price impact &amp; hourly JLP utilization borrow</span></td><td>Oracle / Pool</td><td class="fee-code">0.0600%</td><td class="fee-code">0.0600%</td><td><span class="vol-badge">$11.91B</span></td><td>Solana (JLP Pool)<span class="sub-note">SOL, ETH, BTC majors</span></td><td><a href="https://station.jup.ag/guides/perpetual-exchange/overview" target="_blank" rel="noopener">文档</a></td></tr><tr><td><a href="https://extended.exchange" target="_blank" rel="noopener"><strong>Extended</strong></a><span class="sub-note">Tier 1 crypto perps (0.0150% taker on RWA perps; maker rebates at high maker share)</span></td><td>ZK-Rollup CLOB</td><td class="fee-code">0.0000%</td><td class="fee-code">0.0350%</td><td><span class="vol-badge">$4.05B</span></td><td>Starknet (USDC)<span class="sub-note">Crypto &amp; RWA perpetuals</span></td><td><a href="https://docs.extended.exchange" target="_blank" rel="noopener">文档</a></td></tr><tr><td><a href="https://trade.vestmarkets.com" target="_blank" rel="noopener"><strong>Vest Exchange</strong></a><span class="sub-note">0% maker / 0.0100% standard taker (0.0025% on select US equity indices)</span></td><td>ZK Risk Engine</td><td class="fee-code">0.0000%</td><td class="fee-code">0.0100%</td><td><span class="vol-badge">$2.66B</span></td><td>Arbitrum / Vest Rollup<span class="sub-note">24/7 US equities, FX &amp; crypto perps</span></td><td><a href="https://docs.vestmarkets.com" target="_blank" rel="noopener">文档</a></td></tr><tr><td><a href="https://orderly.network" target="_blank" rel="noopener"><strong>Orderly Network</strong></a><span class="sub-note">Base headless protocol tier; each broker frontend sets retail maker/taker (typically 0%–0.02% / 0.03%–0.06%)</span></td><td>Headless Shared CLOB</td><td class="fee-code">0.0000%</td><td class="fee-code">0.0300%</td><td><span class="vol-badge">$1.23B</span></td><td>Orderly Chain (EVM L2s + Solana)<span class="sub-note">Crypto perpetuals across omnichain brokers</span></td><td><a href="https://orderly.network/docs" target="_blank" rel="noopener">文档</a></td></tr><tr><td><a href="https://dydx.trade" target="_blank" rel="noopener"><strong>dYdX v4</strong></a><span class="sub-note">Tier 1 base schedule (volume tiers unlock negative maker rebates up to -0.0110%)</span></td><td>App-Chain CLOB</td><td class="fee-code">0.0100%</td><td class="fee-code">0.0500%</td><td><span class="vol-badge">$1.01B</span></td><td>dYdX Chain (Cosmos Noble USDC)<span class="sub-note">Crypto perpetuals focus</span></td><td><a href="https://docs.dydx.exchange" target="_blank" rel="noopener">文档</a></td></tr><tr><td><a href="https://app.paradex.trade" target="_blank" rel="noopener"><strong>Paradex</strong></a><span class="sub-note">0% / 0% Retail Interactive profile; Pro API tier: -0.0050%–0.0030% maker / 0.0200%–0.0300% taker</span></td><td>ZK-Rollup CLOB</td><td class="fee-code">0.0000%</td><td class="fee-code">0.0000%</td><td><span class="vol-badge">$147.3M</span></td><td>Starknet Appchain (USDC)<span class="sub-note">Crypto perps &amp; perpetual options</span></td><td><a href="https://docs.paradex.trade" target="_blank" rel="noopener">文档</a></td></tr><tr><td><a href="https://app.ostium.io" target="_blank" rel="noopener"><strong>Ostium</strong></a><span class="sub-note">0.0300%–0.1000% opening fee by asset class ($0 closing fee) + $0.10 oracle fee + rollover</span></td><td>Oracle / RWA Engine</td><td class="fee-code">0.0300%</td><td class="fee-code">0.0600%</td><td><span class="vol-badge">$137.5M</span></td><td>Arbitrum One (USDC)<span class="sub-note">FX, gold, silver, oil, indices &amp; US equities</span></td><td><a href="https://ostium-labs.gitbook.io/ostium-docs" target="_blank" rel="noopener">文档</a></td></tr><tr><td><a href="https://app.drift.trade" target="_blank" rel="noopener"><strong>Drift Protocol</strong></a><span class="sub-note">Base Tier 1 includes -0.0020% maker rebate / 0.0350%–0.1000% taker depending on market tier</span></td><td>Hybrid CLOB + Pool</td><td class="fee-code">-0.0020%</td><td class="fee-code">0.0350%</td><td><span class="vol-badge">$11.6M</span></td><td>Solana<span class="sub-note">Crypto &amp; prediction markets</span></td><td><a href="https://docs.drift.trade" target="_blank" rel="noopener">文档</a></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="ranking">
+          <h2>2. 交易终端排行榜（按近 30 天盈利用户比例排序）</h2>
+          <p>精选 26 个近 30 天活跃交易用户 &ge;150 人的 Hyperliquid Builder 交易终端与钱包永续入口，数据来自 <a href="https://app.coinmarketman.com/hypertracker/builders" target="_blank" rel="noopener">CoinMarketMan HyperTracker</a>（快照日期：2026-12-09）。</p>
+          <div class="callout"><strong>链上观察：</strong>专业剥头皮、配对交易与聪明钱跟单工作台（<code>MetaScalp 50%</code>、<code>Moonbot 44%</code>、<code>Hyperdash 37%</code>、<code>Entropy.io 30%</code>、<code>Pear 28%</code>）盈利用户占比达 23%–50%；而大众消费级移动端与钱包内置永续多集中在 9%–22%，且部分钱包前端单边加价高达 <code>0.100%</code>。</div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>排名</th>
+                  <th>交易终端 / 钱包</th>
+                  <th>盈利用户比例 (30d)</th>
+                  <th>近 30 天交易量</th>
+                  <th>30天活跃用户</th>
+                  <th>Builder 加价</th>
+                  <th>标签</th>
+                  <th>链上详情</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td class="num"><strong>#1</strong></td><td><strong>MetaScalp</strong></td><td class="bar-cell"><div class="bar-row"><span class="bar-val">50%</span><div class="bar-track"><div class="bar-fill" style="width:100%"></div></div></div></td><td class="num">$365.87M</td><td class="num">882</td><td class="fee-code">0.020%</td><td><span class="tag">Pro Terminal</span></td><td><a href="https://app.coinmarketman.com/hypertracker/builder/0xa9ab442f9dfe752dc74b666c41e7a0498baf8687" target="_blank" rel="noopener">查看</a></td></tr><tr><td class="num"><strong>#2</strong></td><td><strong>Moonbot</strong></td><td class="bar-cell"><div class="bar-row"><span class="bar-val">44%</span><div class="bar-track"><div class="bar-fill" style="width:88%"></div></div></div></td><td class="num">$509.58M</td><td class="num">177</td><td class="fee-code">0.015%</td><td><span class="tag">Pro Terminal</span><span class="tag">Agent Trading</span></td><td><a href="https://app.coinmarketman.com/hypertracker/builder/0xb84c7fb41ee7d8781e2b0d59eed2accd2ae99533" target="_blank" rel="noopener">查看</a></td></tr><tr><td class="num"><strong>#3</strong></td><td><strong>Hyperdash</strong></td><td class="bar-cell"><div class="bar-row"><span class="bar-val">37%</span><div class="bar-track"><div class="bar-fill" style="width:74%"></div></div></div></td><td class="num">$3.62B</td><td class="num">1,334</td><td class="fee-code">0.050%</td><td><span class="tag">Copy Trading</span><span class="tag">Pro Terminal</span></td><td><a href="https://app.coinmarketman.com/hypertracker/builder/0xe966a12bf7b93838096e4519a684519ab22df618" target="_blank" rel="noopener">查看</a></td></tr><tr><td class="num"><strong>#4</strong></td><td><strong>Entropy.io</strong></td><td class="bar-cell"><div class="bar-row"><span class="bar-val">30%</span><div class="bar-track"><div class="bar-fill" style="width:60%"></div></div></div></td><td class="num">$370.73M</td><td class="num">5,556</td><td class="fee-code">0.008%</td><td><span class="tag">Pro Terminal</span></td><td><a href="https://app.coinmarketman.com/hypertracker/builder/0xcd254d2a328f7f67c7c6fef930a4757516f7b601" target="_blank" rel="noopener">查看</a></td></tr><tr><td class="num"><strong>#5</strong></td><td><strong>Pear Protocol</strong></td><td class="bar-cell"><div class="bar-row"><span class="bar-val">28%</span><div class="bar-track"><div class="bar-fill" style="width:56%"></div></div></div></td><td class="num">$53.27M</td><td class="num">261</td><td class="fee-code">0.060%</td><td><span class="tag">Pro Terminal</span></td><td><a href="https://app.coinmarketman.com/hypertracker/builder/0x3dca96c1facc33d41c71488662817c70a626ac9d" target="_blank" rel="noopener">查看</a></td></tr><tr><td class="num"><strong>#6</strong></td><td><strong>Axiom</strong></td><td class="bar-cell"><div class="bar-row"><span class="bar-val">25%</span><div class="bar-track"><div class="bar-fill" style="width:50%"></div></div></div></td><td class="num">$731.99M</td><td class="num">2,356</td><td class="fee-code">0.024%</td><td><span class="tag">Pro Terminal</span><span class="tag">Aggregator</span></td><td><a href="https://app.coinmarketman.com/hypertracker/builder/0x1cc34f6af34653c515b47a83e1de70ba9b0cda1f" target="_blank" rel="noopener">查看</a></td></tr><tr><td class="num"><strong>#7</strong></td><td><strong>Tria</strong></td><td class="bar-cell"><div class="bar-row"><span class="bar-val">25%</span><div class="bar-track"><div class="bar-fill" style="width:50%"></div></div></div></td><td class="num">$77.12M</td><td class="num">385</td><td class="fee-code">0.050%</td><td><span class="tag">Mobile</span><span class="tag">Wallet Perps</span></td><td><a href="https://app.coinmarketman.com/hypertracker/builder/0x9f83fe01f4a62d44e8ca471e2eeb42b5c05531d9" target="_blank" rel="noopener">查看</a></td></tr><tr><td class="num"><strong>#8</strong></td><td><strong>Insilico Terminal</strong></td><td class="bar-cell"><div class="bar-row"><span class="bar-val">23%</span><div class="bar-track"><div class="bar-fill" style="width:46%"></div></div></div></td><td class="num">$2.51B</td><td class="num">623</td><td class="fee-code">0.010%</td><td><span class="tag">Pro Terminal</span></td><td><a href="https://app.coinmarketman.com/hypertracker/builder/0x2868fc0d9786a740b491577a43502259efa78a39" target="_blank" rel="noopener">查看</a></td></tr><tr><td class="num"><strong>#9</strong></td><td><strong>NEAR.com</strong></td><td class="bar-cell"><div class="bar-row"><span class="bar-val">23%</span><div class="bar-track"><div class="bar-fill" style="width:46%"></div></div></div></td><td class="num">$160.91M</td><td class="num">508</td><td class="fee-code">0.070%</td><td><span class="tag">Wallet Perps</span></td><td><a href="https://app.coinmarketman.com/hypertracker/builder/0xf85a61857c0682b9b59d562310df106b4f785688" target="_blank" rel="noopener">查看</a></td></tr><tr><td class="num"><strong>#10</strong></td><td><strong>fomo</strong></td><td class="bar-cell"><div class="bar-row"><span class="bar-val">22%</span><div class="bar-track"><div class="bar-fill" style="width:44%"></div></div></div></td><td class="num">$8.98B</td><td class="num">30,945</td><td class="fee-code">0.050%</td><td><span class="tag">Mobile</span><span class="tag">Copy Trading</span></td><td><a href="https://app.coinmarketman.com/hypertracker/builder/0x2a2b6b093a9813fbd8cddae800c3d17d46460d17" target="_blank" rel="noopener">查看</a></td></tr><tr><td class="num"><strong>#11</strong></td><td><strong>Phantom</strong></td><td class="bar-cell"><div class="bar-row"><span class="bar-val">22%</span><div class="bar-track"><div class="bar-fill" style="width:44%"></div></div></div></td><td class="num">$3.66B</td><td class="num">44,155</td><td class="fee-code">0.050%</td><td><span class="tag">Wallet Perps</span><span class="tag">Mobile</span></td><td><a href="https://app.coinmarketman.com/hypertracker/builder/0xb84168cf3be63c6b8dad05ff5d755e97432ff80b" target="_blank" rel="noopener">查看</a></td></tr><tr><td class="num"><strong>#12</strong></td><td><strong>Trust Wallet</strong></td><td class="bar-cell"><div class="bar-row"><span class="bar-val">22%</span><div class="bar-track"><div class="bar-fill" style="width:44%"></div></div></div></td><td class="num">$3.36B</td><td class="num">15,266</td><td class="fee-code">0.100%</td><td><span class="tag">Wallet Perps</span><span class="tag">Mobile</span></td><td><a href="https://app.coinmarketman.com/hypertracker/builder/0x5af1b5f44207784dcb850bbb4143c5dcd1885f71" target="_blank" rel="noopener">查看</a></td></tr><tr><td class="num"><strong>#13</strong></td><td><strong>MetaMask</strong></td><td class="bar-cell"><div class="bar-row"><span class="bar-val">22%</span><div class="bar-track"><div class="bar-fill" style="width:44%"></div></div></div></td><td class="num">$1.74B</td><td class="num">12,977</td><td class="fee-code">0.100%</td><td><span class="tag">Wallet Perps</span><span class="tag">Mobile</span></td><td><a href="https://app.coinmarketman.com/hypertracker/builder/0xe95a5e31904e005066614247d309e00d8ad753aa" target="_blank" rel="noopener">查看</a></td></tr><tr><td class="num"><strong>#14</strong></td><td><strong>Rabby Wallet</strong></td><td class="bar-cell"><div class="bar-row"><span class="bar-val">21%</span><div class="bar-track"><div class="bar-fill" style="width:42%"></div></div></div></td><td class="num">$2.22B</td><td class="num">6,413</td><td class="fee-code">0.040%</td><td><span class="tag">Wallet Perps</span></td><td><a href="https://app.coinmarketman.com/hypertracker/builder/0xad9be64fd7a35d99a138b87cb212baefbcdcf045" target="_blank" rel="noopener">查看</a></td></tr><tr><td class="num"><strong>#15</strong></td><td><strong>OneKey</strong></td><td class="bar-cell"><div class="bar-row"><span class="bar-val">21%</span><div class="bar-track"><div class="bar-fill" style="width:42%"></div></div></div></td><td class="num">$708.28M</td><td class="num">912</td><td class="fee-code">0.080%</td><td><span class="tag">Wallet Perps</span><span class="tag">Mobile</span></td><td><a href="https://app.coinmarketman.com/hypertracker/builder/0x9b12e858da780a96876e3018780cf0d83359b0bb" target="_blank" rel="noopener">查看</a></td></tr><tr><td class="num"><strong>#16</strong></td><td><strong>Rainbow Wallet</strong></td><td class="bar-cell"><div class="bar-row"><span class="bar-val">21%</span><div class="bar-track"><div class="bar-fill" style="width:42%"></div></div></div></td><td class="num">$105.01M</td><td class="num">617</td><td class="fee-code">0.050%</td><td><span class="tag">Wallet Perps</span><span class="tag">Mobile</span></td><td><a href="https://app.coinmarketman.com/hypertracker/builder/0x60dc8e3dad2e4e0738e813b9cb09b9c00b5e0fc9" target="_blank" rel="noopener">查看</a></td></tr><tr><td class="num"><strong>#17</strong></td><td><strong>Liquid</strong></td><td class="bar-cell"><div class="bar-row"><span class="bar-val">20%</span><div class="bar-track"><div class="bar-fill" style="width:40%"></div></div></div></td><td class="num">$1.54B</td><td class="num">4,986</td><td class="fee-code">0.045%</td><td><span class="tag">Mobile</span><span class="tag">Aggregator</span></td><td><a href="https://app.coinmarketman.com/hypertracker/builder/0x6d4e7f472e6a491b98cbeed327417e310ae8ce48" target="_blank" rel="noopener">查看</a></td></tr><tr><td class="num"><strong>#18</strong></td><td><strong>Bitget Wallet</strong></td><td class="bar-cell"><div class="bar-row"><span class="bar-val">20%</span><div class="bar-track"><div class="bar-fill" style="width:40%"></div></div></div></td><td class="num">$587.56M</td><td class="num">2,037</td><td class="fee-code">0.100%</td><td><span class="tag">Wallet Perps</span><span class="tag">Mobile</span></td><td><a href="https://app.coinmarketman.com/hypertracker/builder/0xdf39721d2c4fc0fedc92c68e3879ba594bb64750" target="_blank" rel="noopener">查看</a></td></tr><tr><td class="num"><strong>#19</strong></td><td><strong>Blockchain.com</strong></td><td class="bar-cell"><div class="bar-row"><span class="bar-val">20%</span><div class="bar-track"><div class="bar-fill" style="width:40%"></div></div></div></td><td class="num">$243.58M</td><td class="num">548</td><td class="fee-code">0.000%</td><td><span class="tag">Wallet Perps</span><span class="tag">Mobile</span></td><td><a href="https://app.coinmarketman.com/hypertracker/builder/0xdbc27ea7aa99274026404b2fa21114815d9997a6" target="_blank" rel="noopener">查看</a></td></tr><tr><td class="num"><strong>#20</strong></td><td><strong>Dexly</strong></td><td class="bar-cell"><div class="bar-row"><span class="bar-val">20%</span><div class="bar-track"><div class="bar-fill" style="width:40%"></div></div></div></td><td class="num">$91.95M</td><td class="num">182</td><td class="fee-code">0.050%</td><td><span class="tag">Pro Terminal</span></td><td><a href="https://app.coinmarketman.com/hypertracker/builder/0x22047776933bc123d0602ed17aaf0d2f5647df0c" target="_blank" rel="noopener">查看</a></td></tr><tr><td class="num"><strong>#21</strong></td><td><strong>Legend</strong></td><td class="bar-cell"><div class="bar-row"><span class="bar-val">19%</span><div class="bar-track"><div class="bar-fill" style="width:38%"></div></div></div></td><td class="num">$152.50M</td><td class="num">3,487</td><td class="fee-code">0.050%</td><td><span class="tag">Mobile</span><span class="tag">Copy Trading</span></td><td><a href="https://app.coinmarketman.com/hypertracker/builder/0x4e65de9ca0abe3d36f7e3d7a7ce9f0dbe406a412" target="_blank" rel="noopener">查看</a></td></tr><tr><td class="num"><strong>#22</strong></td><td><strong>Invo</strong></td><td class="bar-cell"><div class="bar-row"><span class="bar-val">18%</span><div class="bar-track"><div class="bar-fill" style="width:36%"></div></div></div></td><td class="num">$1.32B</td><td class="num">31,519</td><td class="fee-code">0.035%</td><td><span class="tag">Mobile</span><span class="tag">Copy Trading</span></td><td><a href="https://app.coinmarketman.com/hypertracker/builder/0x557edb253b1d7ed5f15b248a5a3fd919fa5d3c81" target="_blank" rel="noopener">查看</a></td></tr><tr><td class="num"><strong>#23</strong></td><td><strong>Coinbase Wallet</strong></td><td class="bar-cell"><div class="bar-row"><span class="bar-val">17%</span><div class="bar-track"><div class="bar-fill" style="width:34%"></div></div></div></td><td class="num">$572.37M</td><td class="num">3,131</td><td class="fee-code">0.085%</td><td><span class="tag">Wallet Perps</span><span class="tag">Mobile</span></td><td><a href="https://app.coinmarketman.com/hypertracker/builder/0x5aafc1f252d544f744d17a4e734afd6efc47ede4" target="_blank" rel="noopener">查看</a></td></tr><tr><td class="num"><strong>#24</strong></td><td><strong>Mass</strong></td><td class="bar-cell"><div class="bar-row"><span class="bar-val">11%</span><div class="bar-track"><div class="bar-fill" style="width:22%"></div></div></div></td><td class="num">$65.67M</td><td class="num">266</td><td class="fee-code">0.055%</td><td><span class="tag">Mobile</span></td><td><a href="https://app.coinmarketman.com/hypertracker/builder/0xf944069b489f1ebff4c3c6a6014d58cbef7c7009" target="_blank" rel="noopener">查看</a></td></tr><tr><td class="num"><strong>#25</strong></td><td><strong>Dreamcash</strong></td><td class="bar-cell"><div class="bar-row"><span class="bar-val">10%</span><div class="bar-track"><div class="bar-fill" style="width:20%"></div></div></div></td><td class="num">$43.52M</td><td class="num">1,032</td><td class="fee-code">0.045%</td><td><span class="tag">Mobile</span></td><td><a href="https://app.coinmarketman.com/hypertracker/builder/0x4950994884602d1b6c6d96e4fe30f58205c39395" target="_blank" rel="noopener">查看</a></td></tr><tr><td class="num"><strong>#26</strong></td><td><strong>Based (BasedApp)</strong></td><td class="bar-cell"><div class="bar-row"><span class="bar-val">9%</span><div class="bar-track"><div class="bar-fill" style="width:18%"></div></div></div></td><td class="num">$150.45M</td><td class="num">1,993</td><td class="fee-code">0.025%</td><td><span class="tag">Mobile</span></td><td><a href="https://app.coinmarketman.com/hypertracker/builder/0x1924b8561eef20e70ede628a296175d358be80e5" target="_blank" rel="noopener">查看</a></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="terminals">
+          <h2>3. Layer 2 交易终端、聚合器与 AI Agent 界面（34 个）</h2>
+          <p>将订单路由至底层流动性的交易前端与应用，支持按下方能力标签一键筛选——全程无任何返佣链接。</p>
+          <div class="filter-bar" id="tag-filters" role="group" aria-label="Filter terminals by tag">
+            <button class="filter-btn active" data-tag="ALL">全部 (34)</button><button class="filter-btn" data-tag="Copy Trading">Copy Trading 跟单 (7)</button><button class="filter-btn" data-tag="Mobile">Mobile 移动端 (15)</button><button class="filter-btn" data-tag="Aggregator">Aggregator 聚合器 (6)</button><button class="filter-btn" data-tag="Agent Trading">Agent Trading 智能体 (5)</button><button class="filter-btn" data-tag="Pro Terminal">Pro Terminal 专业终端 (12)</button><button class="filter-btn" data-tag="Wallet Perps">Wallet Perps 钱包永续 (3)</button><button class="filter-btn" data-tag="Telegram / Social">Telegram / Social 社交 (1)</button><button class="filter-btn" data-tag="Broker Frontend">Broker Frontend 券商前端 (3)</button>
+          </div>
+          <p class="filter-meta" id="filter-count">当前显示 34 / 34 个交易终端</p>
+          <div class="table-wrap">
+            <table id="terminals-table">
+              <thead>
+                <tr>
+                  <th>交易终端 / 钱包</th>
+                  <th>标签</th>
+                  <th>底层流动性</th>
+                  <th>核心定位</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr data-tags="Mobile|Copy Trading"><td><a href="https://fomo.family" target="_blank" rel="noopener"><strong>fomo</strong></a></td><td><span class="tag">Mobile</span><span class="tag">Copy Trading</span></td><td>Hyperliquid</td><td>面向大众用户的移动端永续交易体验、社交动态与交易员发现</td></tr><tr data-tags="Mobile|Aggregator"><td><a href="https://www.liquid.trade" target="_blank" rel="noopener"><strong>Liquid</strong></a></td><td><span class="tag">Mobile</span><span class="tag">Aggregator</span></td><td>Hyperliquid</td><td>支持加密、HIP-3 美股与大宗商品的自托管移动/桌面交易应用</td></tr><tr data-tags="Mobile"><td><a href="https://basedapp.io" target="_blank" rel="noopener"><strong>Based (BasedApp)</strong></a></td><td><span class="tag">Mobile</span></td><td>Hyperliquid</td><td>结合 Visa 消费卡与法币出入金生态的移动端零售交易终端</td></tr><tr data-tags="Mobile|Copy Trading"><td><a href="https://invoapp.com" target="_blank" rel="noopener"><strong>Invo</strong></a></td><td><span class="tag">Mobile</span><span class="tag">Copy Trading</span></td><td>Hyperliquid</td><td>基于 HyperCore 的高活跃用户数移动社交与跟单交易应用</td></tr><tr data-tags="Mobile"><td><a href="https://dexari.com" target="_blank" rel="noopener"><strong>Dexari</strong></a></td><td><span class="tag">Mobile</span></td><td>Hyperliquid</td><td>原生 iOS/Android 自托管永续与现货交易界面</td></tr><tr data-tags="Mobile|Copy Trading"><td><a href="https://legend.xyz" target="_blank" rel="noopener"><strong>Legend</strong></a></td><td><span class="tag">Mobile</span><span class="tag">Copy Trading</span></td><td>Hyperliquid</td><td>主打好友社交体验的移动端永续合约交易应用</td></tr><tr data-tags="Mobile|Copy Trading"><td><a href="https://lootbase.com" target="_blank" rel="noopener"><strong>Stack (Lootbase)</strong></a></td><td><span class="tag">Mobile</span><span class="tag">Copy Trading</span></td><td>Hyperliquid</td><td>面向移动端的杠杆永续、Meme 与跟单交易终端</td></tr><tr data-tags="Mobile"><td><a href="https://mass.money" target="_blank" rel="noopener"><strong>Mass</strong></a></td><td><span class="tag">Mobile</span></td><td>Hyperliquid</td><td>支持链上加密与股票永续合约的移动交易应用</td></tr><tr data-tags="Mobile"><td><a href="https://dreamcash.xyz" target="_blank" rel="noopener"><strong>Dreamcash</strong></a></td><td><span class="tag">Mobile</span></td><td>Hyperliquid</td><td>消费级移动端永续合约交易前端</td></tr><tr data-tags="Mobile|Wallet Perps"><td><a href="https://okto.tech" target="_blank" rel="noopener"><strong>Okto</strong></a></td><td><span class="tag">Mobile</span><span class="tag">Wallet Perps</span></td><td>Hyperliquid</td><td>内置 Hyperliquid 永续交易的链抽象移动 DeFi 钱包</td></tr><tr data-tags="Mobile|Wallet Perps"><td><a href="https://app.tria.so" target="_blank" rel="noopener"><strong>Tria</strong></a></td><td><span class="tag">Mobile</span><span class="tag">Wallet Perps</span></td><td>Hyperliquid</td><td>集成链抽象钱包、消费卡与永续交易的新金融移动终端</td></tr><tr data-tags="Mobile|Pro Terminal"><td><a href="https://tabtrader.com" target="_blank" rel="noopener"><strong>TabTrader</strong></a></td><td><span class="tag">Mobile</span><span class="tag">Pro Terminal</span></td><td>Hyperliquid, dYdX, Multiple CEXs</td><td>多交易所统一行情图表、预警与移动/网页执行终端</td></tr><tr data-tags="Pro Terminal"><td><a href="https://insilicoterminal.com" target="_blank" rel="noopener"><strong>Insilico Terminal</strong></a></td><td><span class="tag">Pro Terminal</span></td><td>Hyperliquid, Multiple CEXs/DEXs</td><td>专业低延迟交易工作台，支持快捷键、追单、分段挂单与 TWAP</td></tr><tr data-tags="Pro Terminal"><td><a href="https://metascalp.io" target="_blank" rel="noopener"><strong>MetaScalp</strong></a></td><td><span class="tag">Pro Terminal</span></td><td>Hyperliquid, Multiple CEXs</td><td>专注盘口 DOM 剥头皮与成交集群可视化分析的桌面终端</td></tr><tr data-tags="Pro Terminal|Agent Trading"><td><a href="https://moonbot.pro" target="_blank" rel="noopener"><strong>Moonbot</strong></a></td><td><span class="tag">Pro Terminal</span><span class="tag">Agent Trading</span></td><td>Hyperliquid, Multiple CEXs</td><td>支持 Tick 级图表与自动化策略机器人执行的算法交易终端</td></tr><tr data-tags="Pro Terminal|Aggregator"><td><a href="https://axiom.trade" target="_blank" rel="noopener"><strong>Axiom</strong></a></td><td><span class="tag">Pro Terminal</span><span class="tag">Aggregator</span></td><td>Hyperliquid, Solana Spot</td><td>融合 Solana 现货扫链与 Hyperliquid 永续执行的高速网页终端</td></tr><tr data-tags="Pro Terminal"><td><a href="https://entropy.io" target="_blank" rel="noopener"><strong>Entropy.io</strong></a></td><td><span class="tag">Pro Terminal</span></td><td>Hyperliquid</td><td>超低前端加价（0.008%）的量化永续交易终端</td></tr><tr data-tags="Pro Terminal"><td><a href="https://pear.garden" target="_blank" rel="noopener"><strong>Pear Protocol</strong></a></td><td><span class="tag">Pro Terminal</span></td><td>Hyperliquid, GMX, SYMMIO</td><td>专注一键同步多空配对交易（Pair Trading）与赛道篮子交易的终端</td></tr><tr data-tags="Pro Terminal"><td><a href="https://tealstreet.io" target="_blank" rel="noopener"><strong>Tealstreet</strong></a></td><td><span class="tag">Pro Terminal</span></td><td>Hyperliquid, dYdX, Multiple CEXs</td><td>可深度定制快捷键与多账户管理的衍生品专业交易界面</td></tr><tr data-tags="Pro Terminal|Mobile"><td><a href="https://bullpen.fi" target="_blank" rel="noopener"><strong>Bullpen</strong></a></td><td><span class="tag">Pro Terminal</span><span class="tag">Mobile</span></td><td>Hyperliquid, On-Chain Spot</td><td>统一链上现货发现与 Hyperliquid 永续执行的混合终端</td></tr><tr data-tags="Pro Terminal"><td><a href="https://dexly.trade" target="_blank" rel="noopener"><strong>Dexly</strong></a></td><td><span class="tag">Pro Terminal</span></td><td>Hyperliquid</td><td>构建于 HyperCore 之上的轻量化网页交易前端</td></tr><tr data-tags="Copy Trading|Pro Terminal"><td><a href="https://hyperdash.com" target="_blank" rel="noopener"><strong>Hyperdash</strong></a></td><td><span class="tag">Copy Trading</span><span class="tag">Pro Terminal</span></td><td>Hyperliquid</td><td>链上钱包 PnL 分层分析、聪明钱追踪与一键跟单交易终端</td></tr><tr data-tags="Copy Trading|Aggregator"><td><a href="https://app.copin.io" target="_blank" rel="noopener"><strong>Copin.io</strong></a></td><td><span class="tag">Copy Trading</span><span class="tag">Aggregator</span></td><td>Hyperliquid, GMX, dYdX, Kwenta</td><td>跨 DEX 链上交易员画像分析与自动化永续合约跟单引擎</td></tr><tr data-tags="Telegram / Social|Copy Trading"><td><a href="https://pvp.trade" target="_blank" rel="noopener"><strong>PVP.trade</strong></a></td><td><span class="tag">Telegram / Social</span><span class="tag">Copy Trading</span></td><td>Hyperliquid</td><td>电报群聊永续合约交易机器人，支持反买/跟单与群内盈亏榜</td></tr><tr data-tags="Aggregator"><td><a href="https://vooi.io" target="_blank" rel="noopener"><strong>VOOI</strong></a></td><td><span class="tag">Aggregator</span></td><td>Hyperliquid, Orderly Network, Ostium, GMX, KiloEx</td><td>链抽象跨 DEX 永续聚合器，单账户统一比价与路由</td></tr><tr data-tags="Aggregator"><td><a href="https://app.mux.network" target="_blank" rel="noopener"><strong>MUX Protocol</strong></a></td><td><span class="tag">Aggregator</span></td><td>MUX Pool, GMX, Gains Network</td><td>多链杠杆交易聚合器，动态路由至最低价格冲击底层池</td></tr><tr data-tags="Aggregator|Broker Frontend"><td><a href="https://app.logx.trade" target="_blank" rel="noopener"><strong>LogX</strong></a></td><td><span class="tag">Aggregator</span><span class="tag">Broker Frontend</span></td><td>Orderly Network, Cross-Chain Liquidity</td><td>全链永续合约路由与消费级衍生品前端</td></tr><tr data-tags="Broker Frontend|Mobile"><td><a href="https://pro.woo.org" target="_blank" rel="noopener"><strong>WOOFi Pro</strong></a></td><td><span class="tag">Broker Frontend</span><span class="tag">Mobile</span></td><td>Orderly Network</td><td>依托 Orderly 共享全链订单簿的 CEX 级旗舰券商前端</td></tr><tr data-tags="Broker Frontend"><td><a href="https://perp.raydium.io" target="_blank" rel="noopener"><strong>Raydium Perps</strong></a></td><td><span class="tag">Broker Frontend</span></td><td>Orderly Network</td><td>接入 Orderly 共享订单簿的 Solana 原生永续合约前端</td></tr><tr data-tags="Agent Trading"><td><a href="https://heyanon.ai" target="_blank" rel="noopener"><strong>HeyAnon</strong></a></td><td><span class="tag">Agent Trading</span></td><td>Hyperliquid, GMX, Multi-Chain DeFi</td><td>基于自然语言与 MCP 协议的 AI DeFi 代理执行层，带风控护栏下单</td></tr><tr data-tags="Agent Trading"><td><a href="https://almanak.co" target="_blank" rel="noopener"><strong>Almanak</strong></a></td><td><span class="tag">Agent Trading</span></td><td>Hyperliquid, EVM DeFi</td><td>面向自主金融智能体的意图编排框架，支持非托管 HyperCore 策略执行</td></tr><tr data-tags="Agent Trading|Pro Terminal"><td><a href="https://cod3x.org" target="_blank" rel="noopener"><strong>Cod3x</strong></a></td><td><span class="tag">Agent Trading</span><span class="tag">Pro Terminal</span></td><td>Hyperliquid, Multi-Chain Perps</td><td>事件驱动的 Agentic 交易终端，用于构建并部署自动化量化策略</td></tr><tr data-tags="Agent Trading"><td><a href="https://gizatech.xyz" target="_blank" rel="noopener"><strong>Giza</strong></a></td><td><span class="tag">Agent Trading</span></td><td>Hyperliquid, EVM DeFi</td><td>基于 Session Key 非托管可验证执行的自主 DeFi 金融智能体框架</td></tr><tr data-tags="Wallet Perps|Mobile"><td><a href="https://hyperliquid.gitbook.io/hyperliquid-docs/trading/builder-codes" target="_blank" rel="noopener"><strong>Phantom / Rabby / MetaMask / Trust Wallet Perps</strong></a></td><td><span class="tag">Wallet Perps</span><span class="tag">Mobile</span></td><td>Hyperliquid</td><td>主流钱包内置永续标签页（Rabby 0.04%、Phantom 0.05%、OneKey 0.08%、Coinbase 0.085%、MetaMask/Trust 0.10%）</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="tools">
+          <h2>4. 零 API Key 开源行情 CLI 工具包</h2>
+          <p>零外部依赖，仅需 Node.js 18+ 即可直连交易所公开接口进行实时扫描：</p>
+          <pre><code>git clone https://github.com/m1hawk/awesome-perp-dex.git
+cd awesome-perp-dex
+npm run markets                                        # Top volume, OI &amp; extreme funding APRs
+node tools/check-slippage.mjs BTC 50000                # Live L2 VWAP slippage &amp; 24h real cost
+node tools/scan-rwa-stocks.mjs --limit 25              # Live HIP-3 24/7 stock &amp; pre-IPO contracts
+node tools/check-builder-fee.mjs 0xWallet 0xBuilder    # Audit approved builder fee cap
+npm run venues                                         # Layer 1 exact fees/vol &amp; Layer 2 terminals
+node tools/compare-venues.mjs --layer 2 --tag "Agent Trading"
+npm run ranking                                        # 30d Profitable Users % terminal ranking</code></pre>
+        </section>
+
+        <section id="analytics">
+          <h2>5. 第三方数据分析看板、浏览器与评测基准</h2>
+          <h3>跨协议交易量、资金费率与 Builder 分析</h3>
+          <ul>
+            <li><a href="https://app.coinmarketman.com/hypertracker/builders" target="_blank" rel="noopener">CoinMarketMan HyperTracker</a> — 实时追踪 Hyperliquid Builder Code 收入、近 30 天交易量、活跃用户与各终端盈利用户比例。</li>
+            <li><a href="https://defillama.com/perps" target="_blank" rel="noopener">DefiLlama Perps</a> — 覆盖 200+ 永续合约 DEX 的 24h/7d/30d 交易量、持仓量与协议/构建者收入。</li>
+            <li><a href="https://www.coinglass.com/" target="_blank" rel="noopener">CoinGlass</a> — 全网合约持仓量、跨所资金费率热力图与清算分布。</li>
+            <li><a href="https://coinalyze.net/" target="_blank" rel="noopener">Coinalyze</a> — 多交易所聚合 OI、累计成交量差（CVD）、爆仓与历史资金费率图表。</li>
+            <li><a href="https://velo.xyz/" target="_blank" rel="noopener">Velo Data</a> — 追踪年化资金费率曲线、基差与持仓量的衍生品终端。</li>
+            <li><a href="https://app.laevitas.ch/" target="_blank" rel="noopener">Laevitas</a> — 量化加密永续合约与期权市场分析平台。</li>
+            <li><a href="https://tokenterminal.com/" target="_blank" rel="noopener">Token Terminal</a> — 标准化 DeFi 协议财务报表与手续费估值指标。</li>
+            <li><a href="https://dune.com/" target="_blank" rel="noopener">Dune Analytics</a> — 社区 SQL 看板，追踪永续 DEX 市场份额与跨链桥资金流。</li>
+          </ul>
+          <h3>链上订单簿追踪器与区块浏览器</h3>
+          <ul>
+            <li><a href="https://hyperdash.com/" target="_blank" rel="noopener">Hyperdash</a> — Hyperliquid 钱包 PnL 分层、鲸鱼持仓、跟单与清算热力图。</li>
+            <li><a href="https://data.asxn.xyz/dashboard/hyperliquid-ecosystem" target="_blank" rel="noopener">ASXN Data (Hyperscreener)</a> — 追踪 HyperCore、HIP-3 与 Builder 收入的生态宏观看板。</li>
+            <li><a href="https://hypurrscan.io/" target="_blank" rel="noopener">HypurrScan</a> — HyperCore L1 原生区块、交易、TWAP 与拍卖浏览器。</li>
+            <li><a href="https://purrsec.com/" target="_blank" rel="noopener">Purrsec</a> — HyperEVM 与 HyperCore 区块与智能合约浏览器。</li>
+          </ul>
+          <h3>费率核验、美股合约规格与协议评测基准</h3>
+          <ul>
+            <li><a href="https://perpstarter.com/" target="_blank" rel="noopener">PerpStarter</a> — 一手核验的挂单/吃单阶梯费率表、年化资金费率公式、HIP-3 美股合约规格与 100 分制协议横评。</li>
+            <li><a href="https://perpstarter.com/dex/hyperliquid/fees" target="_blank" rel="noopener">Hyperliquid 7 档费率表与 0.5 BTC 真实持仓成本拆解</a> — 可审计的挂单/吃单、质押折扣与 24 小时资金费率计算。</li>
+            <li><a href="https://perpstarter.com/compare/hyperliquid-vs-lighter" target="_blank" rel="noopener">Hyperliquid vs. Lighter 执行成本深度对比</a> — 0% Standard 费率档 vs 深度订单簿滑点盈亏平衡与 300ms 延迟权衡。</li>
+            <li><a href="https://perpstarter.com/markets/stocks" target="_blank" rel="noopener">7×24 小时 HIP-3 链上美股永续合约参考规格</a> — 覆盖 150+ USDC 结算美股与股指合约（含 <a href="https://perpstarter.com/markets/mu" target="_blank" rel="noopener">xyz:MU 美光</a> 合约详解）。</li>
+            <li><a href="https://perpstarter.com/methodology" target="_blank" rel="noopener">Perp DEX 费率与滑点实测方法论</a> — 年化资金费率公式、实盘入金校验与 100 分制评分权重。</li>
+          </ul>
+        </section>
+      </main>
+
+      <footer>开源维护于 <a href="https://github.com/m1hawk/awesome-perp-dex">github.com/m1hawk/awesome-perp-dex</a>（MIT 协议）。数据快照日期：2026-12-09。中立目录，不含任何返佣链接或投资建议。</footer>
+    </div>
+    <script>
+      (() => {
+        const btns = document.querySelectorAll('#tag-filters .filter-btn');
+        const rows = document.querySelectorAll('#terminals-table tbody tr');
+        const counter = document.getElementById('filter-count');
+        const tpl = "\u5f53\u524d\u663e\u793a {n} / {total} \u4e2a\u4ea4\u6613\u7ec8\u7aef";
+        const total = rows.length;
+        btns.forEach((btn) => {
+          btn.addEventListener('click', () => {
+            btns.forEach((b) => b.classList.remove('active'));
+            btn.classList.add('active');
+            const tag = btn.getAttribute('data-tag');
+            let visible = 0;
+            rows.forEach((tr) => {
+              const tags = (tr.getAttribute('data-tags') || '').split('|');
+              const show = tag === 'ALL' || tags.includes(tag);
+              tr.style.display = show ? '' : 'none';
+              if (show) visible += 1;
+            });
+            if (counter) counter.textContent = tpl.replace('{n}', String(visible)).replace('{total}', String(total));
+          });
+        });
+      })();
+    </script>
+  </body>
+</html>
