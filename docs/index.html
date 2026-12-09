@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Awesome Perp DEX — Protocols, Builder Terminals &amp; Open-Source Market Data Tools</title>
+    <meta
+      name="description"
+      content="Open-source directory of decentralized perpetual exchanges separating primary liquidity venues from builder-code terminals, plus RWA stock perps, analytics dashboards, and zero-key CLI tools."
+    />
+    <link rel="canonical" href="https://m1hawk.github.io/awesome-perp-dex/" />
+    <style>
+      :root {
+        --bg: #f6f8f7;
+        --surface: #ffffff;
+        --ink: #0f1715;
+        --muted: #4b5a55;
+        --line: #dbe3df;
+        --accent: #0d7a62;
+        --code-bg: #0b1613;
+        --code-fg: #e2f3ec;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+        background: var(--bg);
+        color: var(--ink);
+        line-height: 1.65;
+      }
+      .wrap {
+        max-width: 960px;
+        margin: 0 auto;
+        padding: 2.5rem 1.25rem 4rem;
+      }
+      header {
+        border-bottom: 1px solid var(--line);
+        padding-bottom: 1.5rem;
+        margin-bottom: 2rem;
+      }
+      h1 {
+        margin: 0 0 0.6rem;
+        font-size: clamp(1.9rem, 3.6vw, 2.5rem);
+        letter-spacing: -0.02em;
+      }
+      .lead {
+        margin: 0 0 1rem;
+        color: var(--muted);
+        max-width: 72ch;
+      }
+      .pills {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.6rem;
+      }
+      .pill {
+        display: inline-block;
+        padding: 0.35rem 0.75rem;
+        border-radius: 6px;
+        border: 1px solid var(--line);
+        background: var(--surface);
+        color: var(--ink);
+        text-decoration: none;
+        font-size: 0.88rem;
+        font-weight: 600;
+      }
+      .pill:hover { border-color: var(--accent); color: var(--accent); }
+      h2 {
+        margin: 2.4rem 0 0.85rem;
+        font-size: 1.38rem;
+        border-bottom: 1px solid var(--line);
+        padding-bottom: 0.35rem;
+      }
+      h3 { margin: 1.5rem 0 0.5rem; font-size: 1.05rem; }
+      a { color: var(--accent); }
+      .table-wrap {
+        overflow-x: auto;
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        margin: 1rem 0 1.4rem;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 0.88rem;
+      }
+      th, td {
+        text-align: left;
+        padding: 0.68rem 0.8rem;
+        border-bottom: 1px solid #eef2f0;
+        vertical-align: top;
+      }
+      th {
+        background: #eff4f2;
+        font-size: 0.76rem;
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+        color: var(--muted);
+      }
+      pre {
+        background: var(--code-bg);
+        color: var(--code-fg);
+        padding: 1rem 1.15rem;
+        border-radius: 8px;
+        overflow-x: auto;
+        font-size: 0.86rem;
+      }
+      ul { padding-left: 1.25rem; }
+      li { margin-bottom: 0.45rem; }
+      footer {
+        margin-top: 3rem;
+        padding-top: 1.25rem;
+        border-top: 1px solid var(--line);
+        font-size: 0.85rem;
+        color: var(--muted);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <h1>Awesome Perp DEX</h1>
+        <p class="lead">
+          Open-source directory and zero-API-key market data toolkit for decentralized perpetual futures exchanges. Strictly separates <strong>Layer 1 primary liquidity venues</strong> from <strong>Layer 2 builder-code terminals and frontends</strong>.
+        </p>
+        <div class="pills">
+          <a class="pill" href="https://github.com/m1hawk/awesome-perp-dex">GitHub Repository</a>
+          <a class="pill" href="https://github.com/m1hawk/awesome-perp-dex/tree/main/tools">CLI Market Data Tools</a>
+          <a class="pill" href="https://github.com/m1hawk/awesome-perp-dex/blob/main/data/venues.json">venues.json</a>
+          <a class="pill" href="https://github.com/m1hawk/awesome-perp-dex/blob/main/data/terminals.json">terminals.json</a>
+        </div>
+      </header>
+
+      <main>
+        <section id="architecture">
+          <h2>1. Layer 1 Primary Liquidity Venues</h2>
+          <p>Protocols running independent matching engines, liquidity pools, risk/liquidation engines, or headless shared order books.</p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Venue</th>
+                  <th>Category</th>
+                  <th>Settlement</th>
+                  <th>Base Fee Model</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><a href="https://app.hyperliquid.xyz" target="_blank" rel="noopener">Hyperliquid</a></td>
+                  <td>App-Chain CLOB</td>
+                  <td>Hyperliquid L1 (Arbitrum USDC)</td>
+                  <td>Tier 0: 0.0150% maker / 0.0450% taker ($0 order gas)</td>
+                </tr>
+                <tr>
+                  <td><a href="https://app.lighter.xyz" target="_blank" rel="noopener">Lighter</a></td>
+                  <td>ZK-Rollup CLOB</td>
+                  <td>Ethereum ZK-Rollup (USDC)</td>
+                  <td>Standard: 0% / 0% (300ms taker delay); Premium: 0.0040% / 0.0280%</td>
+                </tr>
+                <tr>
+                  <td><a href="https://dydx.trade" target="_blank" rel="noopener">dYdX v4</a></td>
+                  <td>App-Chain CLOB</td>
+                  <td>dYdX Chain (Cosmos)</td>
+                  <td>Tiered maker/taker with volume rebates</td>
+                </tr>
+                <tr>
+                  <td><a href="https://app.paradex.trade" target="_blank" rel="noopener">Paradex</a></td>
+                  <td>ZK-Rollup CLOB</td>
+                  <td>Starknet Appchain</td>
+                  <td>Unified margin across perps and perpetual options</td>
+                </tr>
+                <tr>
+                  <td><a href="https://pro.edgex.exchange" target="_blank" rel="noopener">edgeX</a></td>
+                  <td>ZK-Rollup CLOB</td>
+                  <td>StarkEx / EDGE Chain</td>
+                  <td>Tiered maker/taker schedule</td>
+                </tr>
+                <tr>
+                  <td><a href="https://app.gmx.io" target="_blank" rel="noopener">GMX v2</a></td>
+                  <td>Oracle / Pool</td>
+                  <td>Arbitrum / Avalanche / Solana</td>
+                  <td>Position fee + price impact + borrow rate</td>
+                </tr>
+                <tr>
+                  <td><a href="https://app.ostium.io" target="_blank" rel="noopener">Ostium</a></td>
+                  <td>Oracle / RWA Engine</td>
+                  <td>Arbitrum One</td>
+                  <td>FX, commodities, indices &amp; US equity perps</td>
+                </tr>
+                <tr>
+                  <td><a href="https://trade.vestmarkets.com" target="_blank" rel="noopener">Vest Exchange</a></td>
+                  <td>ZK Risk Engine</td>
+                  <td>Arbitrum / Vest Rollup</td>
+                  <td>24/7 crypto &amp; US equity perps</td>
+                </tr>
+                <tr>
+                  <td><a href="https://orderly.network" target="_blank" rel="noopener">Orderly Network</a></td>
+                  <td>Headless Shared CLOB</td>
+                  <td>Orderly Chain (EVM + Solana)</td>
+                  <td>Base protocol fee + broker frontend markup</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="terminals">
+          <h2>2. Layer 2 Builder Frontends, Terminals &amp; Aggregators</h2>
+          <p>Frontends routing orders into Layer 1 liquidity via Hyperliquid Builder Codes (up to 10 bps perp cap via <code>ApproveBuilderFee</code>), Orderly broker rails, or cross-DEX routers.</p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Terminal / App</th>
+                  <th>Category</th>
+                  <th>Underlying Liquidity</th>
+                  <th>Fee Mechanism</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><a href="https://fomo.family" target="_blank" rel="noopener">fomo</a></td>
+                  <td>Consumer Mobile / Web</td>
+                  <td>Hyperliquid</td>
+                  <td>Hyperliquid Builder Code</td>
+                </tr>
+                <tr>
+                  <td><a href="https://basedapp.io" target="_blank" rel="noopener">Based (BasedApp)</a></td>
+                  <td>Mobile &amp; Web Terminal</td>
+                  <td>Hyperliquid</td>
+                  <td>Hyperliquid Builder Code</td>
+                </tr>
+                <tr>
+                  <td><a href="https://insilicoterminal.com" target="_blank" rel="noopener">Insilico Terminal</a></td>
+                  <td>Pro Workstation</td>
+                  <td>Hyperliquid + CEXs/DEXs</td>
+                  <td>Builder Code / API execution</td>
+                </tr>
+                <tr>
+                  <td><a href="https://dexari.com" target="_blank" rel="noopener">Dexari</a></td>
+                  <td>Mobile Terminal</td>
+                  <td>Hyperliquid</td>
+                  <td>Hyperliquid Builder Code</td>
+                </tr>
+                <tr>
+                  <td><a href="https://bullpen.fi" target="_blank" rel="noopener">Bullpen</a></td>
+                  <td>Trading Terminal</td>
+                  <td>Hyperliquid + Spot</td>
+                  <td>Hyperliquid Builder Code</td>
+                </tr>
+                <tr>
+                  <td><a href="https://dex.woo.org" target="_blank" rel="noopener">WOOFi Pro</a></td>
+                  <td>Broker Frontend</td>
+                  <td>Orderly Network</td>
+                  <td>Orderly Broker Schedule</td>
+                </tr>
+                <tr>
+                  <td><a href="https://vooi.io" target="_blank" rel="noopener">VOOI</a></td>
+                  <td>Perp Aggregator</td>
+                  <td>Hyperliquid, Orderly, Ostium, GMX</td>
+                  <td>Underlying venue + router</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="tools">
+          <h2>3. Zero-Key CLI Market Data Toolkit</h2>
+          <p>All scripts run on Node.js 18+ with zero dependencies against live public exchange APIs:</p>
+          <pre><code>git clone https://github.com/m1hawk/awesome-perp-dex.git
+cd awesome-perp-dex
+npm run markets                           # Top volume, OI &amp; extreme funding APRs
+node tools/check-slippage.mjs BTC 50000   # Live L2 VWAP slippage &amp; 24h real cost
+node tools/scan-rwa-stocks.mjs --limit 25 # Live HIP-3 24/7 stock &amp; pre-IPO contracts
+node tools/check-builder-fee.mjs 0xWallet 0xBuilder
+npm run venues                            # Layer 1 vs. Layer 2 structured matrix</code></pre>
+        </section>
+
+        <section id="analytics">
+          <h2>4. Third-Party Analytics, Explorers &amp; Benchmarks</h2>
+          <h3>Cross-Venue Derivatives &amp; Volume</h3>
+          <ul>
+            <li><a href="https://defillama.com/perps" target="_blank" rel="noopener">DefiLlama Perps</a> — Volume, open interest, and protocol/builder revenue across 70+ perp DEXs.</li>
+            <li><a href="https://www.coinglass.com/" target="_blank" rel="noopener">CoinGlass</a> — Aggregated open interest, funding heatmaps, and liquidation clusters.</li>
+            <li><a href="https://coinalyze.net/" target="_blank" rel="noopener">Coinalyze</a> — Multi-exchange aggregated OI, CVD, liquidations, and funding charts.</li>
+            <li><a href="https://velo.xyz/" target="_blank" rel="noopener">Velo Data</a> — Derivatives terminal tracking funding APRs, basis, and open interest.</li>
+            <li><a href="https://app.laevitas.ch/" target="_blank" rel="noopener">Laevitas</a> — Quantitative perpetuals and options market analytics.</li>
+            <li><a href="https://tokenterminal.com/" target="_blank" rel="noopener">Token Terminal</a> — Protocol fee revenue and financial multiples.</li>
+            <li><a href="https://dune.com/" target="_blank" rel="noopener">Dune Analytics</a> — Community SQL dashboards for perp DEX market share and bridges.</li>
+          </ul>
+          <h3>On-Chain CLOB Trackers &amp; Explorers</h3>
+          <ul>
+            <li><a href="https://hyperdash.com/" target="_blank" rel="noopener">Hyperdash</a> — Trader PnL cohorts, whale positions, and liquidation heatmaps.</li>
+            <li><a href="https://data.asxn.xyz/dashboard/hyperliquid-ecosystem" target="_blank" rel="noopener">ASXN Data (Hyperscreener)</a> — Ecosystem-wide HyperCore, HIP-3, and builder-code revenue analytics.</li>
+            <li><a href="https://hypurrscan.io/" target="_blank" rel="noopener">HypurrScan</a> — Native HyperCore L1 block, transaction, TWAP, and auction explorer.</li>
+            <li><a href="https://purrsec.com/" target="_blank" rel="noopener">Purrsec</a> — HyperEVM and HyperCore block explorer.</li>
+          </ul>
+          <h3>Fee Verification, Contract Specs &amp; Venue Benchmarks</h3>
+          <ul>
+            <li><a href="https://perpstarter.com/" target="_blank" rel="noopener">PerpStarter</a> — Primary-source maker/taker fee tables, annualized funding math, HIP-3 stock perp specs, and 100-point venue comparisons.</li>
+            <li><a href="https://perpstarter.com/dex/hyperliquid/fees" target="_blank" rel="noopener">Hyperliquid 7-Tier Fee Schedule &amp; 0.5 BTC Real-Cost Example</a> — Auditable maker/taker, staking, and 24h funding breakdown.</li>
+            <li><a href="https://perpstarter.com/compare/hyperliquid-vs-lighter" target="_blank" rel="noopener">Hyperliquid vs. Lighter Execution Cost Comparison</a> — 0% Standard tier vs. deep CLOB break-even slippage math and 300ms latency tradeoffs.</li>
+            <li><a href="https://perpstarter.com/markets/stocks" target="_blank" rel="noopener">24/7 HIP-3 On-Chain Stock Perpetuals Reference</a> — Verified specs across 150+ USDC-settled stock and index contracts (including <a href="https://perpstarter.com/markets/mu" target="_blank" rel="noopener">xyz:MU</a>).</li>
+            <li><a href="https://perpstarter.com/methodology" target="_blank" rel="noopener">Perp DEX Fee &amp; Slippage Testing Methodology</a> — Annualized funding formulas, live deposit checks, and 100-point scoring weights.</li>
+          </ul>
+        </section>
+      </main>
+
+      <footer>
+        Maintained in open source at <a href="https://github.com/m1hawk/awesome-perp-dex">github.com/m1hawk/awesome-perp-dex</a> (MIT License). Neutral directory — no referral links or financial advice.
+      </footer>
+    </div>
+  </body>
+</html>

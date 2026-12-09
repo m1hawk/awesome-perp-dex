@@ -1,0 +1,97 @@
+{
+  "asOf": "2026-12-09",
+  "layer": "Layer 2 — Builder Frontends, Trading Terminals, Wallet Perps & Aggregators",
+  "notes": "Interfaces that route orders to Layer 1 matching engines rather than running an independent liquidity pool. Always verify extra frontend/builder fees before signing ApproveBuilderFee or placing orders.",
+  "terminals": [
+    {
+      "id": "fomo",
+      "name": "fomo",
+      "category": "Consumer Mobile / Web Terminal",
+      "underlyingLiquidity": ["Hyperliquid"],
+      "feeMechanism": "Hyperliquid Builder Code (ApproveBuilderFee)",
+      "extraFeeNote": "Adds frontend builder fee on top of Hyperliquid base tiers (protocol cap: 10 bps perps / 100 bps spot)",
+      "focus": "Mobile-first consumer perp trading UX & social discovery",
+      "url": "https://fomo.family"
+    },
+    {
+      "id": "based",
+      "name": "Based (BasedApp)",
+      "category": "Mobile & Web Trading Terminal",
+      "underlyingLiquidity": ["Hyperliquid"],
+      "feeMechanism": "Hyperliquid Builder Code (ApproveBuilderFee)",
+      "extraFeeNote": "Builder fee applied on fills routed through Based frontend",
+      "focus": "Mobile trading experience, card/off-ramp perks & retail order flow",
+      "url": "https://basedapp.io"
+    },
+    {
+      "id": "insilico",
+      "name": "Insilico Terminal",
+      "category": "Pro Desktop / Web Workstation",
+      "underlyingLiquidity": ["Hyperliquid", "Multiple CEXs/DEXs"],
+      "feeMechanism": "Hyperliquid Builder Code / API execution terminal",
+      "extraFeeNote": "Pro execution tooling; verify active builder fee in terminal settings",
+      "focus": "Low-latency hotkeys, advanced order types (scaled/chase/TWAP) & multi-venue execution",
+      "url": "https://insilicoterminal.com"
+    },
+    {
+      "id": "dexari",
+      "name": "Dexari",
+      "category": "Mobile / Web Terminal",
+      "underlyingLiquidity": ["Hyperliquid"],
+      "feeMechanism": "Hyperliquid Builder Code (ApproveBuilderFee)",
+      "extraFeeNote": "Frontend builder fee on top of HyperCore base fee schedule",
+      "focus": "Self-custodial mobile-native trading interface for Hyperliquid markets",
+      "url": "https://dexari.com"
+    },
+    {
+      "id": "bullpen",
+      "name": "Bullpen",
+      "category": "Trading & Discovery Terminal",
+      "underlyingLiquidity": ["Hyperliquid", "On-chain spot venues"],
+      "feeMechanism": "Hyperliquid Builder Code (ApproveBuilderFee)",
+      "extraFeeNote": "Frontend builder fee on routed perp orders",
+      "focus": "Multi-market discovery and fast retail execution UI",
+      "url": "https://bullpen.fi"
+    },
+    {
+      "id": "pvptrade",
+      "name": "PVP.trade",
+      "category": "Telegram & Social Trading Bot",
+      "underlyingLiquidity": ["Hyperliquid"],
+      "feeMechanism": "Hyperliquid Builder Code (ApproveBuilderFee)",
+      "extraFeeNote": "Builder fee on bot-routed perp/spot fills",
+      "focus": "Group chat social trading, leaderboards & Telegram execution",
+      "url": "https://pvp.trade"
+    },
+    {
+      "id": "woofi-pro",
+      "name": "WOOFi Pro",
+      "category": "Broker Perp Frontend",
+      "underlyingLiquidity": ["Orderly Network"],
+      "feeMechanism": "Orderly Network Broker Fee Schedule",
+      "extraFeeNote": "Broker-set maker/taker tiers settled over Orderly shared omnichain CLOB",
+      "focus": "CEX-style orderbook frontend with omnichain deposits backed by Orderly liquidity",
+      "url": "https://dex.woo.org"
+    },
+    {
+      "id": "vooi",
+      "name": "VOOI",
+      "category": "Cross-DEX Perp Aggregator",
+      "underlyingLiquidity": ["Hyperliquid", "Orderly Network", "Ostium", "GMX", "KiloEx"],
+      "feeMechanism": "Underlying venue fees + optional router/builder fee",
+      "extraFeeNote": "Routes across multiple underlying perp engines with chain abstraction",
+      "focus": "Single interface for comparing funding/liquidity and routing across multiple perp DEXs",
+      "url": "https://vooi.io"
+    },
+    {
+      "id": "wallet-perps",
+      "name": "Phantom / Rabby / MetaMask Built-in Perps",
+      "category": "Embedded Wallet Perps",
+      "underlyingLiquidity": ["Hyperliquid"],
+      "feeMechanism": "Hyperliquid Builder Code (ApproveBuilderFee)",
+      "extraFeeNote": "Wallets typically attach an explicit builder fee for in-wallet convenience; check approval prompt",
+      "focus": "One-tap perpetuals inside mainstream self-custody crypto wallets",
+      "url": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/builder-codes"
+    }
+  ]
+}

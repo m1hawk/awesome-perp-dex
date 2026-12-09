@@ -1,0 +1,27 @@
+{
+  "name": "awesome-perp-dex",
+  "version": "1.0.0",
+  "description": "Curated directory of decentralized perpetual exchanges (primary liquidity venues vs. builder-code terminals), RWA stock perps, analytics dashboards, and zero-key CLI market data tools.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "markets": "node tools/scan-markets.mjs",
+    "slippage": "node tools/check-slippage.mjs",
+    "stocks": "node tools/scan-rwa-stocks.mjs",
+    "venues": "node tools/compare-venues.mjs",
+    "builder-fee": "node tools/check-builder-fee.mjs"
+  },
+  "keywords": [
+    "perp-dex",
+    "perpetual-futures",
+    "defi",
+    "hyperliquid",
+    "lighter",
+    "orderbook",
+    "rwa",
+    "trading-tools"
+  ]
+}
