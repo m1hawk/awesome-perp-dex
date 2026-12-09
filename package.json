@@ -1,7 +1,7 @@
 {
   "name": "awesome-perp-dex",
-  "version": "2.0.0",
-  "description": "Curated multilingual directory of decentralized perpetual exchanges (Layer 1 primary liquidity venues with exact fees & 30d volume vs. 34 tagged Layer 2 trading terminals), terminal profitability rankings, RWA stock perps, and zero-key CLI market data tools.",
+  "version": "2.0.1",
+  "description": "Perp DEX fee & 30d volume comparisons, Hyperliquid terminal win-rate rankings, trading terminal directory, and local CLI market-data scripts (EN/ZH/KO).",
   "type": "module",
   "license": "MIT",
   "engines": {

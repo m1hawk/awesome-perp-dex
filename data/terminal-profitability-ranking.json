@@ -1,9 +1,9 @@
 {
   "asOf": "2026-12-09",
-  "title": "Trading Terminal Ranking by 30d Profitable Users %",
+  "title": "Terminal Win-Rate Ranking (30d Profitable Traders %)",
   "source": "CoinMarketMan HyperTracker (https://app.coinmarketman.com/hypertracker/builders)",
   "minUsers30dFilter": 150,
-  "methodology": "Ranks verified Hyperliquid Builder Code trading terminals and embedded wallet perps interfaces with >=150 active 30-day traders by their 30-day Profitable Users % (percentage of active addresses routing orders through each builder code that ended the 30-day window with positive net PnL). Tie-broken by 30-day trading volume descending. Small single-whale or private-desk builders (<150 users) are excluded to avoid small-sample statistical noise.",
+  "methodology": "Share of active addresses routing orders through each Hyperliquid builder code that finished the 30-day window with net positive PnL. Filtered to terminals and wallets with at least 150 active traders over the last 30 days to avoid tiny private-desk noise; ties broken by 30-day volume.",
   "rankings": [
     {
       "rank": 1,

@@ -1,6 +1,6 @@
 {
   "asOf": "2026-12-09",
-  "layer": "Layer 2 — Trading Terminals, Builder Frontends, Aggregators & AI Agent Interfaces",
+  "layer": "Trading Terminals, Mobile Apps, Aggregators & Wallet Perps",
   "tagTaxonomy": [
     "Mobile",
     "Copy Trading",
@@ -8,10 +8,10 @@
     "Agent Trading",
     "Pro Terminal",
     "Wallet Perps",
-    "Telegram / Social",
-    "Broker Frontend"
+    "Telegram Bot",
+    "Orderly Broker"
   ],
-  "notes": "Interfaces that route orders to Layer 1 matching engines rather than running an independent liquidity pool. Always verify extra builder/frontend fees before signing approvals or placing orders.",
+  "notes": "Frontends, mobile apps, aggregators, AI trading tools, and wallets that route orders into underlying perp DEXs. Many charge an extra frontend/builder fee on top of base protocol tiers.",
   "terminals": [
     {
       "id": "fomo",
@@ -19,7 +19,7 @@
       "tags": ["Mobile", "Copy Trading"],
       "underlyingLiquidity": ["Hyperliquid"],
       "builderFee": "0.050%",
-      "focus": "Mobile-first consumer perp UX, social feed & trader discovery",
+      "focus": "Mobile perp app with live trade feeds and popular trader leaderboards (+0.05% extra fee)",
       "url": "https://fomo.family"
     },
     {
@@ -28,7 +28,7 @@
       "tags": ["Mobile", "Aggregator"],
       "underlyingLiquidity": ["Hyperliquid"],
       "builderFee": "0.045%",
-      "focus": "Self-custodial mobile & desktop app for crypto, HIP-3 stocks & commodities",
+      "focus": "Mobile and desktop app for trading crypto, US stock perps, and commodities on Hyperliquid (+0.045% fee)",
       "url": "https://www.liquid.trade"
     },
     {
@@ -37,7 +37,7 @@
       "tags": ["Mobile"],
       "underlyingLiquidity": ["Hyperliquid"],
       "builderFee": "0.025%",
-      "focus": "Retail mobile trading app integrated with Visa spend card & off-ramp",
+      "focus": "Mobile trading app paired with a Visa card and direct fiat off-ramp (+0.025% fee)",
       "url": "https://basedapp.io"
     },
     {
@@ -46,7 +46,7 @@
       "tags": ["Mobile", "Copy Trading"],
       "underlyingLiquidity": ["Hyperliquid"],
       "builderFee": "0.035%",
-      "focus": "High-user-count mobile social & copy-trading interface on HyperCore",
+      "focus": "High-traffic mobile social and copy-trading app built on Hyperliquid (+0.035% fee)",
       "url": "https://invoapp.com"
     },
     {
@@ -55,7 +55,7 @@
       "tags": ["Mobile"],
       "underlyingLiquidity": ["Hyperliquid"],
       "builderFee": "Builder Code",
-      "focus": "Native self-custodial iOS/Android perp & spot trading interface",
+      "focus": "Native iOS and Android self-custody app for Hyperliquid perps and spot",
       "url": "https://dexari.com"
     },
     {
@@ -64,7 +64,7 @@
       "tags": ["Mobile", "Copy Trading"],
       "underlyingLiquidity": ["Hyperliquid"],
       "builderFee": "0.050%",
-      "focus": "Social mobile trading app (\"Trading with Friends\")",
+      "focus": "Social mobile app centered around trading with friends and sharing live PnL (+0.05% fee)",
       "url": "https://legend.xyz"
     },
     {
@@ -73,7 +73,7 @@
       "tags": ["Mobile", "Copy Trading"],
       "underlyingLiquidity": ["Hyperliquid"],
       "builderFee": "Builder Code",
-      "focus": "Mobile leveraged perps, memecoins & copy-trading app",
+      "focus": "Mobile app combining Hyperliquid perps, memecoins, and one-tap copy trading",
       "url": "https://lootbase.com"
     },
     {
@@ -82,7 +82,7 @@
       "tags": ["Mobile"],
       "underlyingLiquidity": ["Hyperliquid"],
       "builderFee": "0.055%",
-      "focus": "Mobile app for on-chain crypto & equity perpetuals",
+      "focus": "Mobile trading app for crypto and on-chain stock perps (+0.055% fee)",
       "url": "https://mass.money"
     },
     {
@@ -91,7 +91,7 @@
       "tags": ["Mobile"],
       "underlyingLiquidity": ["Hyperliquid"],
       "builderFee": "0.045%",
-      "focus": "Consumer mobile perp trading frontend",
+      "focus": "Simplified mobile trading interface for retail perp traders (+0.045% fee)",
       "url": "https://dreamcash.xyz"
     },
     {
@@ -100,7 +100,7 @@
       "tags": ["Mobile", "Wallet Perps"],
       "underlyingLiquidity": ["Hyperliquid"],
       "builderFee": "Builder Code",
-      "focus": "Chain-abstracted mobile DeFi wallet with native Hyperliquid futures",
+      "focus": "Mobile wallet that abstracts gas and bridging while routing perps to Hyperliquid",
       "url": "https://okto.tech"
     },
     {
@@ -109,43 +109,43 @@
       "tags": ["Mobile", "Wallet Perps"],
       "underlyingLiquidity": ["Hyperliquid"],
       "builderFee": "0.050%",
-      "focus": "Chain-abstracted neofinance wallet, card & perp trading terminal",
+      "focus": "Multi-chain wallet with built-in Hyperliquid perps and a spend card (+0.05% fee)",
       "url": "https://app.tria.so"
     },
     {
       "id": "tabtrader",
       "name": "TabTrader",
       "tags": ["Mobile", "Pro Terminal"],
-      "underlyingLiquidity": ["Hyperliquid", "dYdX", "Multiple CEXs"],
+      "underlyingLiquidity": ["Hyperliquid", "dYdX", "CEXs"],
       "builderFee": "API / Builder",
-      "focus": "Multi-exchange mobile & web charting terminal with unified alerts",
+      "focus": "Multi-exchange mobile and web charting terminal with price alerts and direct order execution",
       "url": "https://tabtrader.com"
     },
     {
       "id": "insilico",
       "name": "Insilico Terminal",
       "tags": ["Pro Terminal"],
-      "underlyingLiquidity": ["Hyperliquid", "Multiple CEXs/DEXs"],
+      "underlyingLiquidity": ["Hyperliquid", "CEXs/DEXs"],
       "builderFee": "0.010%",
-      "focus": "Low-latency execution workstation with hotkeys, chase, scaled & TWAP orders",
+      "focus": "Fast desktop/web terminal with hotkeys, chase orders, scaled limits, and TWAP (+0.01% fee)",
       "url": "https://insilicoterminal.com"
     },
     {
       "id": "metascalp",
       "name": "MetaScalp",
       "tags": ["Pro Terminal"],
-      "underlyingLiquidity": ["Hyperliquid", "Multiple CEXs"],
+      "underlyingLiquidity": ["Hyperliquid", "CEXs"],
       "builderFee": "0.020%",
-      "focus": "DOM order-book scalping desktop terminal with visual cluster tape",
+      "focus": "Desktop DOM order-book scalping terminal with cluster tape and heatmaps (+0.02% fee)",
       "url": "https://metascalp.io"
     },
     {
       "id": "moonbot",
       "name": "Moonbot",
       "tags": ["Pro Terminal", "Agent Trading"],
-      "underlyingLiquidity": ["Hyperliquid", "Multiple CEXs"],
+      "underlyingLiquidity": ["Hyperliquid", "CEXs"],
       "builderFee": "0.015%",
-      "focus": "Algorithmic tick-chart desktop terminal & automated bot execution",
+      "focus": "Tick-chart desktop terminal with built-in rule-based auto-trading bots (+0.015% fee)",
       "url": "https://moonbot.pro"
     },
     {
@@ -154,7 +154,7 @@
       "tags": ["Pro Terminal", "Aggregator"],
       "underlyingLiquidity": ["Hyperliquid", "Solana Spot"],
       "builderFee": "0.024%",
-      "focus": "Fast web execution terminal combining Solana spot discovery & Hyperliquid perps",
+      "focus": "High-speed web terminal pairing Solana spot discovery with Hyperliquid perps (+0.024% fee)",
       "url": "https://axiom.trade"
     },
     {
@@ -163,7 +163,7 @@
       "tags": ["Pro Terminal"],
       "underlyingLiquidity": ["Hyperliquid"],
       "builderFee": "0.008%",
-      "focus": "Ultra-low-markup quantitative perp trading interface",
+      "focus": "Low-markup trading interface on Hyperliquid (+0.008% builder fee)",
       "url": "https://entropy.io"
     },
     {
@@ -172,16 +172,16 @@
       "tags": ["Pro Terminal"],
       "underlyingLiquidity": ["Hyperliquid", "GMX", "SYMMIO"],
       "builderFee": "0.060%",
-      "focus": "Simultaneous long/short pair-trading & narrative basket execution terminal",
+      "focus": "Simultaneous long/short pair trading and sector basket execution (+0.06% fee)",
       "url": "https://pear.garden"
     },
     {
       "id": "tealstreet",
       "name": "Tealstreet",
       "tags": ["Pro Terminal"],
-      "underlyingLiquidity": ["Hyperliquid", "dYdX", "Multiple CEXs"],
+      "underlyingLiquidity": ["Hyperliquid", "dYdX", "CEXs"],
       "builderFee": "API / Free",
-      "focus": "Customizable hotkey & multi-account futures execution workstation",
+      "focus": "Customizable hotkey and multi-account futures terminal",
       "url": "https://tealstreet.io"
     },
     {
@@ -190,7 +190,7 @@
       "tags": ["Pro Terminal", "Mobile"],
       "underlyingLiquidity": ["Hyperliquid", "On-Chain Spot"],
       "builderFee": "Builder Code",
-      "focus": "Unified on-chain spot & Hyperliquid perpetual trading terminal",
+      "focus": "Web and mobile terminal combining on-chain spot tokens with Hyperliquid perps",
       "url": "https://bullpen.fi"
     },
     {
@@ -199,7 +199,7 @@
       "tags": ["Pro Terminal"],
       "underlyingLiquidity": ["Hyperliquid"],
       "builderFee": "0.050%",
-      "focus": "Streamlined web execution frontend on HyperCore",
+      "focus": "Lightweight web frontend routed to Hyperliquid (+0.05% fee)",
       "url": "https://dexly.trade"
     },
     {
@@ -208,7 +208,7 @@
       "tags": ["Copy Trading", "Pro Terminal"],
       "underlyingLiquidity": ["Hyperliquid"],
       "builderFee": "0.050%",
-      "focus": "Cohort PnL analytics, smart-money tracking & direct copy-trading terminal",
+      "focus": "Tracks profitable Hyperliquid wallets, open positions, and supports direct copy trading (+0.05% fee)",
       "url": "https://hyperdash.com"
     },
     {
@@ -217,25 +217,25 @@
       "tags": ["Copy Trading", "Aggregator"],
       "underlyingLiquidity": ["Hyperliquid", "GMX", "dYdX", "Kwenta"],
       "builderFee": "Per-trade",
-      "focus": "Cross-DEX on-chain trader profiler and automated perpetual copy-trading engine",
+      "focus": "Analyzes trader win rates across multiple perp DEXs and mirrors positions automatically",
       "url": "https://app.copin.io"
     },
     {
       "id": "pvptrade",
       "name": "PVP.trade",
-      "tags": ["Telegram / Social", "Copy Trading"],
+      "tags": ["Telegram Bot", "Copy Trading"],
       "underlyingLiquidity": ["Hyperliquid"],
       "builderFee": "Builder Code",
-      "focus": "Telegram group-chat perpetual trading bot, counter-trading & PnL leaderboards",
+      "focus": "Telegram group-chat perp bot with one-click copy/counter-trade and group PnL leaderboards",
       "url": "https://pvp.trade"
     },
     {
       "id": "vooi",
       "name": "VOOI",
       "tags": ["Aggregator"],
-      "underlyingLiquidity": ["Hyperliquid", "Orderly Network", "Ostium", "GMX", "KiloEx"],
+      "underlyingLiquidity": ["Hyperliquid", "Orderly", "Ostium", "GMX", "KiloEx"],
       "builderFee": "Router",
-      "focus": "Chain-abstracted perpetual DEX aggregator with unified balance routing",
+      "focus": "Routes perp orders across multiple DEXs from one unified balance without manual bridging",
       "url": "https://vooi.io"
     },
     {
@@ -244,43 +244,43 @@
       "tags": ["Aggregator"],
       "underlyingLiquidity": ["MUX Pool", "GMX", "Gains Network"],
       "builderFee": "Aggregator",
-      "focus": "Multi-chain leveraged trading aggregator dynamically routing for lowest price impact",
+      "focus": "Compares liquidity pools across Arbitrum and other EVM chains to pick the lowest-cost route",
       "url": "https://app.mux.network"
     },
     {
       "id": "logx",
       "name": "LogX",
-      "tags": ["Aggregator", "Broker Frontend"],
-      "underlyingLiquidity": ["Orderly Network", "Cross-Chain Liquidity"],
+      "tags": ["Aggregator", "Orderly Broker"],
+      "underlyingLiquidity": ["Orderly Network", "Cross-Chain"],
       "builderFee": "Broker tier",
-      "focus": "Omnichain perpetual router and consumer derivatives frontend",
+      "focus": "Multi-chain perp router and trading frontend backed by Orderly and external liquidity",
       "url": "https://app.logx.trade"
     },
     {
       "id": "woofi-pro",
       "name": "WOOFi Pro",
-      "tags": ["Broker Frontend", "Mobile"],
+      "tags": ["Orderly Broker", "Mobile"],
       "underlyingLiquidity": ["Orderly Network"],
       "builderFee": "Broker tier",
-      "focus": "Flagship CEX-grade order-book broker powered by Orderly omnichain CLOB",
+      "focus": "Order-book perp frontend by WOO, settled on Orderly's shared book",
       "url": "https://pro.woo.org"
     },
     {
       "id": "raydium-perps",
       "name": "Raydium Perps",
-      "tags": ["Broker Frontend"],
+      "tags": ["Orderly Broker"],
       "underlyingLiquidity": ["Orderly Network"],
       "builderFee": "Broker tier",
-      "focus": "Solana-native perpetual futures frontend settled via Orderly shared order book",
+      "focus": "Solana-native perp frontend settled via Orderly's shared order book",
       "url": "https://perp.raydium.io"
     },
     {
       "id": "heyanon",
       "name": "HeyAnon",
       "tags": ["Agent Trading"],
-      "underlyingLiquidity": ["Hyperliquid", "GMX", "Multi-Chain DeFi"],
+      "underlyingLiquidity": ["Hyperliquid", "GMX", "Multi-Chain"],
       "builderFee": "Agent / MCP",
-      "focus": "Conversational AI & MCP execution layer translating natural language into guarded perp orders",
+      "focus": "Chat and MCP interface for placing perp orders with preset size and leverage limits",
       "url": "https://heyanon.ai"
     },
     {
@@ -289,16 +289,16 @@
       "tags": ["Agent Trading"],
       "underlyingLiquidity": ["Hyperliquid", "EVM DeFi"],
       "builderFee": "Agent SDK",
-      "focus": "Intent-based autonomous financial agent framework supporting non-custodial HyperCore strategies",
+      "focus": "Developer framework for running automated Hyperliquid strategies via non-custodial agent wallets",
       "url": "https://almanak.co"
     },
     {
       "id": "cod3x",
       "name": "Cod3x",
       "tags": ["Agent Trading", "Pro Terminal"],
-      "underlyingLiquidity": ["Hyperliquid", "Multi-Chain Perps"],
+      "underlyingLiquidity": ["Hyperliquid", "Multi-Chain"],
       "builderFee": "Agent",
-      "focus": "Event-driven agentic trading terminal for building and deploying automated quant strategies",
+      "focus": "Low-code terminal for building and running event-triggered automated perp strategies",
       "url": "https://cod3x.org"
     },
     {
@@ -307,17 +307,44 @@
       "tags": ["Agent Trading"],
       "underlyingLiquidity": ["Hyperliquid", "EVM DeFi"],
       "builderFee": "Session Key",
-      "focus": "Verifiable autonomous DeFi agents executing strategies via non-custodial session keys",
+      "focus": "Automated trading agents operating through scoped session keys (trade-only, no withdrawal rights)",
       "url": "https://gizatech.xyz"
     },
     {
-      "id": "wallet-perps",
-      "name": "Phantom / Rabby / MetaMask / Trust Wallet Perps",
+      "id": "rabby-perps",
+      "name": "Rabby Wallet",
+      "tags": ["Wallet Perps"],
+      "underlyingLiquidity": ["Hyperliquid"],
+      "builderFee": "0.040%",
+      "focus": "Built-in Hyperliquid perps inside Rabby browser/mobile wallet (+0.04% extra fee per fill)",
+      "url": "https://rabby.io"
+    },
+    {
+      "id": "phantom-perps",
+      "name": "Phantom",
       "tags": ["Wallet Perps", "Mobile"],
       "underlyingLiquidity": ["Hyperliquid"],
-      "builderFee": "0.040%–0.100%",
-      "focus": "Native in-wallet perp trading tabs (Rabby 0.04%, Phantom 0.05%, OneKey 0.08%, Coinbase 0.085%, MetaMask & Trust 0.10%)",
-      "url": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/builder-codes"
+      "builderFee": "0.050%",
+      "focus": "Built-in perps tab inside Phantom wallet; largest wallet trader base (+0.05% extra fee)",
+      "url": "https://phantom.com"
+    },
+    {
+      "id": "metamask-perps",
+      "name": "MetaMask",
+      "tags": ["Wallet Perps", "Mobile"],
+      "underlyingLiquidity": ["Hyperliquid"],
+      "builderFee": "0.100%",
+      "focus": "In-wallet perp trading routed to Hyperliquid (+0.10% extra builder fee per side)",
+      "url": "https://metamask.io"
+    },
+    {
+      "id": "trustwallet-perps",
+      "name": "Trust Wallet",
+      "tags": ["Wallet Perps", "Mobile"],
+      "underlyingLiquidity": ["Hyperliquid"],
+      "builderFee": "0.100%",
+      "focus": "In-wallet perp trading inside Trust Wallet (+0.10% extra builder fee per side)",
+      "url": "https://trustwallet.com"
     }
   ]
 }
