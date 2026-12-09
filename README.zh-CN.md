@@ -163,7 +163,7 @@
 - **[Aster](https://www.asterdex.com)** 与 **[Extended](https://extended.exchange)** — 对 RWA 合约提供单独低费率档（吃单分别为 `0.0125%` 和 `0.0150%`）。
 - **[Lighter](https://app.lighter.xyz)** — 以太坊 ZK-Rollup 上提供部分热门美股、指数与外汇合约。
 
-合约细则参考：[7×24 小时链上美股合约指南](https://perpstarter.com/markets/stocks) · [xyz:MU（美光）合约规格拆解](https://perpstarter.com/markets/mu)
+合约细则参考：[7×24 小时链上美股合约指南](https://perpstarter.com/markets/stocks)
 
 ---
 
@@ -241,10 +241,7 @@ npm run ranking
 - [Lighter 官方交易费率与账户档位](https://docs.lighter.xyz/trading/trading-fees)
 - [Lighter 官方推荐返佣规则](https://docs.lighter.xyz/programs/referral-program)
 - [Hyperliquid 手续费阶梯与 0.5 BTC 实盘成本拆解](https://perpstarter.com/dex/hyperliquid/fees)
-- [Hyperliquid vs. Lighter 交易成本对比](https://perpstarter.com/compare/hyperliquid-vs-lighter)
 - [链上合约成本测算说明](https://perpstarter.com/methodology)
-- [Hyperliquid 手机端 PWA 安装与假 App 避坑](https://perpstarter.com/dex/hyperliquid/app)
-- [Hyperliquid 美国与地区访问限制说明](https://perpstarter.com/dex/hyperliquid/us-availability)
 
 ---
 

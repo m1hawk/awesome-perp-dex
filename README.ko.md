@@ -163,7 +163,7 @@ PC 스캘핑·실행 터미널(`MetaScalp`, `Moonbot`, `Insilico`)과 카피·�
 - **[Aster](https://www.asterdex.com)** & **[Extended](https://extended.exchange)** — RWA 선물 전용 저수수료 요율(시장가 각각 `0.0125%`, `0.0150%`).
 - **[Lighter](https://app.lighter.xyz)** — 이더리움 ZK-Rollup 기반 주요 주식·지수·FX 선물.
 
-종목 스펙 참고: [24/7 온체인 미국 주식 선물 가이드](https://perpstarter.com/markets/stocks) · [xyz:MU (마이크론) 계약 스펙 정리](https://perpstarter.com/markets/mu)
+종목 스펙 참고: [24/7 온체인 미국 주식 선물 가이드](https://perpstarter.com/markets/stocks)
 
 ---
 
@@ -241,10 +241,7 @@ npm run ranking
 - [Lighter 공식 수수료 및 계정 유형](https://docs.lighter.xyz/trading/trading-fees)
 - [Lighter 공식 레퍼럴 프로그램 규정](https://docs.lighter.xyz/programs/referral-program)
 - [Hyperliquid 수수료 등급표 & 0.5 BTC 실비용 계산](https://perpstarter.com/dex/hyperliquid/fees)
-- [Hyperliquid vs. Lighter 체결 비용 비교](https://perpstarter.com/compare/hyperliquid-vs-lighter)
 - [선물 DEX 비용 측정 기준](https://perpstarter.com/methodology)
-- [Hyperliquid 모바일 PWA 설치 및 가짜 앱 주의사항](https://perpstarter.com/dex/hyperliquid/app)
-- [Hyperliquid 미국 및 국가별 이용 가능 여부](https://perpstarter.com/dex/hyperliquid/us-availability)
 
 ---
 

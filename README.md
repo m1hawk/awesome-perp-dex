@@ -163,7 +163,7 @@ Several perp DEXs now list US equities, stock indices, metals, FX, and pre-IPO v
 - **[Aster](https://www.asterdex.com)** & **[Extended](https://extended.exchange)** — Dedicated lower-fee RWA perp tiers (`0.0125%` and `0.0150%` taker).
 - **[Lighter](https://app.lighter.xyz)** — Select stock, index, and FX perps on Ethereum ZK-rollup.
 
-Contract specs: [24/7 On-Chain US Stock Perps Guide](https://perpstarter.com/markets/stocks) · [xyz:MU (Micron) Contract Breakdown](https://perpstarter.com/markets/mu)
+Contract specs: [24/7 On-Chain US Stock Perps Guide](https://perpstarter.com/markets/stocks)
 
 ---
 
@@ -241,10 +241,7 @@ npm run ranking
 - [Lighter Trading Fees & Account Types](https://docs.lighter.xyz/trading/trading-fees)
 - [Lighter Referral Program Rules](https://docs.lighter.xyz/programs/referral-program)
 - [Hyperliquid Fee Schedule & 0.5 BTC Cost Breakdown](https://perpstarter.com/dex/hyperliquid/fees)
-- [Hyperliquid vs. Lighter Cost Comparison](https://perpstarter.com/compare/hyperliquid-vs-lighter)
 - [How Perp DEX Costs Are Tested](https://perpstarter.com/methodology)
-- [Hyperliquid Mobile PWA Setup & Fake App Checks](https://perpstarter.com/dex/hyperliquid/app)
-- [Hyperliquid US & Regional Availability](https://perpstarter.com/dex/hyperliquid/us-availability)
 
 ---
 
