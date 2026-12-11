@@ -216,6 +216,7 @@ npm run ranking
 - **[ASXN Data (Hyperscreener)](https://data.asxn.xyz/dashboard/hyperliquid-ecosystem)** — HyperCore volume, HIP-3 markets, builder revenue, and staking metrics.
 - **[HypurrScan](https://hypurrscan.io/)** — Block, transaction, TWAP, and auction explorer for HyperCore L1.
 - **[Purrsec](https://purrsec.com/)** — Block and contract explorer for HyperEVM and HyperCore.
+- **[RektCheck](https://roastmytrade.com/whales)** — Read-only Hyperliquid 200-whale directory, live whale liquidation risk radar, multi-exchange fee comparator, and hosted MCP server (`/mcp`).
 
 ### Fee Breakdowns & Cost Comparisons
 - **[PerpStarter](https://perpstarter.com/)** — Side-by-side perp DEX fee schedules, funding rate math, and real-order cost breakdowns.
