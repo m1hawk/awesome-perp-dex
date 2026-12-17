@@ -555,6 +555,21 @@
       "builderFee": "Builder Code",
       "focus": "Browser-based market-making and delta-neutral bot across Hyperliquid HIP-3, Lighter, and RWA perp DEXs using trade-only keys",
       "url": "https://sypherscore.com/vesper"
+    },
+    {
+      "id": "bitpont-arbitrum",
+      "name": "Bitpont (Arbitrum)",
+      "tags": [
+        "Pro Terminal"
+      ],
+      "underlyingLiquidity": [
+        "GMX v2"
+      ],
+      "builderFee": "No added interface fee on GMX v2",
+      "focus": "Web terminal for ETH/USD and BTC/USD perpetuals on Arbitrum One with USDC collateral",
+      "url": "https://www.bitpont.com/perps/arbitrum/",
+      "asOf": "2026-12-17",
+      "feeSource": "https://www.bitpont.com/fees/"
     }
   ]
 }

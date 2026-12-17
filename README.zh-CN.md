@@ -21,7 +21,7 @@
 - [为什么要把底层 DEX 和交易终端分开看](#为什么要把底层-dex-和交易终端分开看)
 - [永续合约 DEX 费率与近 30 天交易量](#永续合约-dex-费率与近-30-天交易量)
 - [交易终端盈利账户占比排行（近 30 天）](#交易终端盈利账户占比排行近-30-天)
-- [交易终端、手机 App 与钱包入口（37 个）](#交易终端手机-app-与钱包入口37-个)
+- [交易终端、手机 App 与钱包入口（39 个）](#交易终端手机-app-与钱包入口39-个)
 - [7×24 小时链上美股、大宗商品与 Pre-IPO 合约](#724-小时链上美股大宗商品与-pre-ipo-合约)
 - [命令行行情与查费率脚本（`tools/`）](#命令行行情与查费率脚本tools)
 - [常用数据看板、浏览器与参考资料](#常用数据看板浏览器与参考资料)
@@ -105,7 +105,7 @@
 
 ---
 
-## 交易终端、手机 App 与钱包入口（38 个）
+## 交易终端、手机 App 与钱包入口（39 个）
 
 在[中文网页版](https://m1hawk.github.io/awesome-perp-dex/zh/#terminals)可以按分类一键筛选，本地也可以运行 `node tools/compare-venues.mjs --terminals --tag "Agent Trading"`。
 
@@ -132,6 +132,7 @@
 | **[Tealstreet](https://tealstreet.io)** | 专业终端 | Hyperliquid、dYdX、多家 CEX | 可深度自定义快捷键、方便多账户切单的合约交易界面 |
 | **[Bullpen](https://bullpen.fi)** | 专业终端、手机端 | Hyperliquid、链上现货 | 同时看链上现货和 Hyperliquid 合约的网页/移动终端 |
 | **[Dexly](https://dexly.trade)** | 专业终端 | Hyperliquid | 接 Hyperliquid 深度的轻量网页交易端（额外收 `0.05%`） |
+| **[Bitpont (Arbitrum)](https://www.bitpont.com/perps/arbitrum/)** | 专业终端 | GMX v2 | 在 Arbitrum One 上以 USDC 为保证金交易 ETH/USD 和 BTC/USD 永续合约 |
 | **[Hyperdash](https://hyperdash.com)** | 跟单、专业终端 | Hyperliquid | 查 Hyperliquid 聪明钱胜率、实时持仓，并支持直接一键跟单（额外收 `0.05%`） |
 | **[Copin.io](https://app.copin.io)** | 跟单、聚合器 | Hyperliquid、GMX、dYdX、Kwenta | 扒各家 DEX 历史高胜率地址，支持跨所自动同步跟单 |
 | **[PVP.trade](https://pvp.trade)** | TG 机器人、跟单 | Hyperliquid | Telegram 群聊合约机器人，支持一键跟单、反买和群内盈亏榜 |

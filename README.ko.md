@@ -21,7 +21,7 @@
 - [거래소(DEX)와 트레이딩 터미널을 나눠 보는 이유](#거래소dex와-트레이딩-터미널을-나눠-보는-이유)
 - [주요 무기한 선물 DEX 수수료 & 30일 거래량](#주요-무기한-선물-dex-수수료--30일-거래량)
 - [터미널별 수익 유저 비율 순위 (최근 30일)](#터미널별-수익-유저-비율-순위-최근-30일)
-- [트레이딩 터미널 · 모바일 앱 · 지갑 목록 (37개)](#트레이딩-터미널--모바일-앱--지갑-목록-37개)
+- [트레이딩 터미널 · 모바일 앱 · 지갑 목록 (39개)](#트레이딩-터미널--모바일-앱--지갑-목록-39개)
 - [24/7 온체인 미국 주식, 원자재 및 Pre-IPO 선물](#247-온체인-미국-주식-원자재-및-pre-ipo-선물)
 - [커맨드라인 시세·수수료 조회 스크립트 (`tools/`)](#커맨드라인-시세수수료-조회-스크립트-tools)
 - [주요 데이터 대시보드 & 참고 자료](#주요-데이터-대시보드--참고-자료)
@@ -105,7 +105,7 @@ PC 스캘핑·실행 터미널(`MetaScalp`, `Moonbot`, `Insilico`)과 카피·�
 
 ---
 
-## 트레이딩 터미널 · 모바일 앱 · 지갑 목록 (38개)
+## 트레이딩 터미널 · 모바일 앱 · 지갑 목록 (39개)
 
 [한국어 웹 페이지](https://m1hawk.github.io/awesome-perp-dex/ko/#terminals)에서 분류 버튼으로 바로 골라 보거나 `node tools/compare-venues.mjs --terminals --tag "Agent Trading"`으로 필터링할 수 있습니다.
 
@@ -132,6 +132,7 @@ PC 스캘핑·실행 터미널(`MetaScalp`, `Moonbot`, `Insilico`)과 카피·�
 | **[Tealstreet](https://tealstreet.io)** | 프로 터미널 | Hyperliquid, dYdX, CEX | 커스텀 단축키와 멀티 계정 전환이 편한 선물 전문 터미널 |
 | **[Bullpen](https://bullpen.fi)** | 프로 터미널, 모바일 | Hyperliquid, 온체인 현물 | 온체인 현물과 Hyperliquid 선물을 함께 보는 웹·모바일 터미널 |
 | **[Dexly](https://dexly.trade)** | 프로 터미널 | Hyperliquid | Hyperliquid 오더북에 바로 연결되는 경량 웹 프론트엔드 (`+0.05%`) |
+| **[Bitpont (Arbitrum)](https://www.bitpont.com/perps/arbitrum/)** | 프로 터미널 | GMX v2 | Arbitrum One에서 USDC를 담보로 ETH/USD 및 BTC/USD 무기한 선물 거래 |
 | **[Hyperdash](https://hyperdash.com)** | 카피 트레이딩, 프로 터미널 | Hyperliquid | Hyperliquid 고수 지갑 승률·포지션 추적 및 바로 카피 트레이딩 (`+0.05%`) |
 | **[Copin.io](https://app.copin.io)** | 카피 트레이딩, 애그리게이터 | Hyperliquid, GMX, dYdX, Kwenta | 여러 선물 DEX의 고승률 지갑을 분석하고 자동으로 포지션을 복사 |
 | **[PVP.trade](https://pvp.trade)** | 텔레그램 봇, 카피 트레이딩 | Hyperliquid | 텔레그램 방 안에서 카피·역추종 주문과 그룹 수익률 랭킹을 즐기는 봇 |

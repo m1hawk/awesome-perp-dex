@@ -21,7 +21,7 @@ Side-by-side maker/taker fees and 30-day volume for major perp DEXs, separated f
 - [DEXs vs. Trading Terminals: Why They Are Listed Separately](#dexs-vs-trading-terminals-why-they-are-listed-separately)
 - [Perp DEX Fees & 30d Volume](#perp-dex-fees--30d-volume)
 - [Terminal Win-Rate Ranking (30d Profitable Traders %)](#terminal-win-rate-ranking-30d-profitable-traders-)
-- [Trading Terminals, Apps & Wallets (37 Tools)](#trading-terminals-apps--wallets-37-tools)
+- [Trading Terminals, Apps & Wallets (39 Tools)](#trading-terminals-apps--wallets-39-tools)
 - [24/7 On-Chain Stocks, Commodities & Pre-IPO Perps](#247-on-chain-stocks-commodities--pre-ipo-perps)
 - [Open-Source Market Scripts (`tools/`)](#open-source-market-scripts-tools)
 - [Dashboards, Explorers & Fee Guides](#dashboards-explorers--fee-guides)
@@ -105,7 +105,7 @@ Desktop execution terminals (`MetaScalp`, `Moonbot`, `Insilico`) and copy/pair t
 
 ---
 
-## Trading Terminals, Apps & Wallets (38 Tools)
+## Trading Terminals, Apps & Wallets (39 Tools)
 
 Filter interactively on the [web page](https://m1hawk.github.io/awesome-perp-dex/#terminals) or locally via CLI (`node tools/compare-venues.mjs --terminals --tag "Agent Trading"`).
 
@@ -132,6 +132,7 @@ Filter interactively on the [web page](https://m1hawk.github.io/awesome-perp-dex
 | **[Tealstreet](https://tealstreet.io)** | `Pro Terminal` | Hyperliquid, dYdX, CEXs | Customizable hotkey and multi-account futures terminal |
 | **[Bullpen](https://bullpen.fi)** | `Pro Terminal`, `Mobile` | Hyperliquid, On-Chain Spot | Web and mobile terminal combining on-chain spot tokens with Hyperliquid perps |
 | **[Dexly](https://dexly.trade)** | `Pro Terminal` | Hyperliquid | Lightweight web frontend routed to Hyperliquid (`+0.05%` fee) |
+| **[Bitpont (Arbitrum)](https://www.bitpont.com/perps/arbitrum/)** | `Pro Terminal` | GMX v2 | Web terminal for ETH/USD and BTC/USD perpetuals on Arbitrum One with USDC collateral |
 | **[Hyperdash](https://hyperdash.com)** | `Copy Trading`, `Pro Terminal` | Hyperliquid | Tracks profitable Hyperliquid wallets, open positions, and direct copy trading (`+0.05%` fee) |
 | **[Copin.io](https://app.copin.io)** | `Copy Trading`, `Aggregator` | Hyperliquid, GMX, dYdX, Kwenta | Analyzes trader win rates across multiple perp DEXs and mirrors positions automatically |
 | **[PVP.trade](https://pvp.trade)** | `Telegram Bot`, `Copy Trading` | Hyperliquid | Telegram group-chat perp bot with one-click copy/counter-trade and group leaderboards |
