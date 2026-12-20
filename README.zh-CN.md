@@ -21,7 +21,7 @@
 - [为什么要把底层 DEX 和交易终端分开看](#为什么要把底层-dex-和交易终端分开看)
 - [永续合约 DEX 费率与近 30 天交易量](#永续合约-dex-费率与近-30-天交易量)
 - [交易终端盈利账户占比排行（近 30 天）](#交易终端盈利账户占比排行近-30-天)
-- [交易终端、手机 App 与钱包入口（37 个）](#交易终端手机-app-与钱包入口37-个)
+- [交易终端、手机 App 与钱包入口（38 个）](#交易终端手机-app-与钱包入口39-个)
 - [7×24 小时链上美股、大宗商品与 Pre-IPO 合约](#724-小时链上美股大宗商品与-pre-ipo-合约)
 - [命令行行情与查费率脚本（`tools/`）](#命令行行情与查费率脚本tools)
 - [常用数据看板、浏览器与参考资料](#常用数据看板浏览器与参考资料)
@@ -105,7 +105,7 @@
 
 ---
 
-## 交易终端、手机 App 与钱包入口（38 个）
+## 交易终端、手机 App 与钱包入口（39 个）
 
 在[中文网页版](https://m1hawk.github.io/awesome-perp-dex/zh/#terminals)可以按分类一键筛选，本地也可以运行 `node tools/compare-venues.mjs --terminals --tag "Agent Trading"`。
 
@@ -145,6 +145,7 @@
 | **[Cod3x](https://cod3x.org)** | AI 交易、专业终端 | Hyperliquid、多链 | 低代码 AI 策略终端，可按行情事件自动触发开平仓 |
 | **[Giza](https://gizatech.xyz)** | AI 交易 | Hyperliquid、EVM | 通过受限 Session Key 授权自动跑链上策略（只有交易权限、无提币权限） |
 | **[Vesper by SypherScore](https://sypherscore.com/vesper)** | AI 交易 | Hyperliquid、Lighter、Ondo 等 | 浏览器端做市与期现套利工具，通过仅限交易权限的密钥跨多家 DEX 自动挂单 |
+| **[compi](https://trade.compi.ai)** | 聚合器、AI 交易 | Hyperliquid、Aster、Lighter、Uniswap 现货 | 网页应用，可先对比同一市场在各交易场所的价格，再在一个界面交易，并提供托管 MCP 服务器连接用户自己的 AI 代理。Builder 费用：代理订单 0.02%（随 30 天交易量下降至 0%），手动交易 0%，S+ 候补名单成员终身 0% |
 | **[Rabby Wallet](https://rabby.io)** | 钱包内置 | Hyperliquid | Rabby 浏览器/手机钱包内置的合约入口，主流钱包里加价最低（额外收 `0.04%`） |
 | **[Phantom](https://phantom.com)** | 钱包内置、手机端 | Hyperliquid | Phantom 钱包内置合约标签页，目前钱包端活跃人数最多（额外收 `0.05%`） |
 | **[MetaMask](https://metamask.io)** | 钱包内置、手机端 | Hyperliquid | 小狐狸钱包内置合约入口，图省事但额外加价偏高（单边多收 `0.10%`） |

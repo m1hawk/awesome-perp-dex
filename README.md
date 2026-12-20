@@ -21,7 +21,7 @@ Side-by-side maker/taker fees and 30-day volume for major perp DEXs, separated f
 - [DEXs vs. Trading Terminals: Why They Are Listed Separately](#dexs-vs-trading-terminals-why-they-are-listed-separately)
 - [Perp DEX Fees & 30d Volume](#perp-dex-fees--30d-volume)
 - [Terminal Win-Rate Ranking (30d Profitable Traders %)](#terminal-win-rate-ranking-30d-profitable-traders-)
-- [Trading Terminals, Apps & Wallets (37 Tools)](#trading-terminals-apps--wallets-37-tools)
+- [Trading Terminals, Apps & Wallets (38 Tools)](#trading-terminals-apps--wallets-39-tools)
 - [24/7 On-Chain Stocks, Commodities & Pre-IPO Perps](#247-on-chain-stocks-commodities--pre-ipo-perps)
 - [Open-Source Market Scripts (`tools/`)](#open-source-market-scripts-tools)
 - [Dashboards, Explorers & Fee Guides](#dashboards-explorers--fee-guides)
@@ -105,7 +105,7 @@ Desktop execution terminals (`MetaScalp`, `Moonbot`, `Insilico`) and copy/pair t
 
 ---
 
-## Trading Terminals, Apps & Wallets (38 Tools)
+## Trading Terminals, Apps & Wallets (39 Tools)
 
 Filter interactively on the [web page](https://m1hawk.github.io/awesome-perp-dex/#terminals) or locally via CLI (`node tools/compare-venues.mjs --terminals --tag "Agent Trading"`).
 
@@ -145,6 +145,7 @@ Filter interactively on the [web page](https://m1hawk.github.io/awesome-perp-dex
 | **[Cod3x](https://cod3x.org)** | `Agent Trading`, `Pro Terminal` | Hyperliquid, Multi-Chain | Low-code terminal for building and running event-triggered automated perp strategies |
 | **[Giza](https://gizatech.xyz)** | `Agent Trading` | Hyperliquid, EVM DeFi | Automated trading agents using scoped session keys (trade-only, no withdrawal rights) |
 | **[Vesper by SypherScore](https://sypherscore.com/vesper)** | `Agent Trading` | Hyperliquid, Lighter, Ondo Perps, Multi-DEX | Browser-based market-making and delta-neutral bot across Hyperliquid HIP-3, Lighter, and RWA perp DEXs using trade-only keys |
+| **[compi](https://trade.compi.ai)** | `Aggregator`, `Agent Trading` | Hyperliquid, Aster, Lighter, Uniswap spot | Web app to compare the same market across venues, then trade from one screen, with a hosted MCP server for your own AI agent. Builder fee: 0.02% on agent orders (drops with 30 day volume to 0%), 0% on manual trades, 0% for life for S+ waitlist members |
 | **[Rabby Wallet](https://rabby.io)** | `Wallet Perps` | Hyperliquid | Built-in Hyperliquid perps inside Rabby browser/mobile wallet (`+0.04%` extra fee) |
 | **[Phantom](https://phantom.com)** | `Wallet Perps`, `Mobile` | Hyperliquid | Built-in perps tab inside Phantom wallet; largest wallet trader base (`+0.05%` extra fee) |
 | **[MetaMask](https://metamask.io)** | `Wallet Perps`, `Mobile` | Hyperliquid | In-wallet perp trading routed to Hyperliquid (`+0.10%` extra fee per side) |

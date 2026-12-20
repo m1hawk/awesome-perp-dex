@@ -21,7 +21,7 @@
 - [거래소(DEX)와 트레이딩 터미널을 나눠 보는 이유](#거래소dex와-트레이딩-터미널을-나눠-보는-이유)
 - [주요 무기한 선물 DEX 수수료 & 30일 거래량](#주요-무기한-선물-dex-수수료--30일-거래량)
 - [터미널별 수익 유저 비율 순위 (최근 30일)](#터미널별-수익-유저-비율-순위-최근-30일)
-- [트레이딩 터미널 · 모바일 앱 · 지갑 목록 (37개)](#트레이딩-터미널--모바일-앱--지갑-목록-37개)
+- [트레이딩 터미널 · 모바일 앱 · 지갑 목록 (38개)](#트레이딩-터미널--모바일-앱--지갑-목록-39개)
 - [24/7 온체인 미국 주식, 원자재 및 Pre-IPO 선물](#247-온체인-미국-주식-원자재-및-pre-ipo-선물)
 - [커맨드라인 시세·수수료 조회 스크립트 (`tools/`)](#커맨드라인-시세수수료-조회-스크립트-tools)
 - [주요 데이터 대시보드 & 참고 자료](#주요-데이터-대시보드--참고-자료)
@@ -105,7 +105,7 @@ PC 스캘핑·실행 터미널(`MetaScalp`, `Moonbot`, `Insilico`)과 카피·�
 
 ---
 
-## 트레이딩 터미널 · 모바일 앱 · 지갑 목록 (38개)
+## 트레이딩 터미널 · 모바일 앱 · 지갑 목록 (39개)
 
 [한국어 웹 페이지](https://m1hawk.github.io/awesome-perp-dex/ko/#terminals)에서 분류 버튼으로 바로 골라 보거나 `node tools/compare-venues.mjs --terminals --tag "Agent Trading"`으로 필터링할 수 있습니다.
 
@@ -145,6 +145,7 @@ PC 스캘핑·실행 터미널(`MetaScalp`, `Moonbot`, `Insilico`)과 카피·�
 | **[Cod3x](https://cod3x.org)** | AI 자동매매, 프로 터미널 | Hyperliquid, 멀티체인 | 복잡한 서버 없이 조건별 자동 진입·청산 전략을 만드는 로우코드 터미널 |
 | **[Giza](https://gizatech.xyz)** | AI 자동매매 | Hyperliquid, EVM | 출금 권한 없는 세션 키로 자동 매매 전략을 실행하는 AI 에이전트 |
 | **[Vesper by SypherScore](https://sypherscore.com/vesper)** | AI 자동매매 | Hyperliquid, Lighter, Ondo 등 | 출금 권한 없는 거래 전용 키로 Hyperliquid HIP-3·Lighter 등에서 마켓메이킹 및 델타 뉴트럴 봇 실행 |
+| **[compi](https://trade.compi.ai)** | 애그리게이터, AI 자동매매 | Hyperliquid, Aster, Lighter, Uniswap 현물 | 여러 거래소의 같은 시장을 비교한 뒤 한 화면에서 거래하는 웹 앱이며, 사용자가 직접 쓰는 AI 에이전트를 연결하는 호스팅 MCP 서버를 제공합니다. 빌더 수수료: 에이전트 주문 0.02%(30일 거래량에 따라 0%까지 하락), 수동 거래 0%, S+ 대기자 명단 회원 평생 0% |
 | **[Rabby Wallet](https://rabby.io)** | 지갑 내장 | Hyperliquid | Rabby 브라우저·모바일 지갑 내장 선물 탭, 주요 지갑 중 추가 수수료가 낮은 편 (`+0.04%`) |
 | **[Phantom](https://phantom.com)** | 지갑 내장, 모바일 | Hyperliquid | Phantom 지갑 내장 선물 탭, 지갑 중 활성 트레이더 수가 가장 많음 (`+0.05%`) |
 | **[MetaMask](https://metamask.io)** | 지갑 내장, 모바일 | Hyperliquid | 메타마스크 지갑 내장 선물 탭, 간편하지만 편도 `0.10%` 추가 수수료 부과 |

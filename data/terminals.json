@@ -555,6 +555,23 @@
       "builderFee": "Builder Code",
       "focus": "Browser-based market-making and delta-neutral bot across Hyperliquid HIP-3, Lighter, and RWA perp DEXs using trade-only keys",
       "url": "https://sypherscore.com/vesper"
+    },
+    {
+      "id": "compi",
+      "name": "compi",
+      "tags": [
+        "Aggregator",
+        "Agent Trading"
+      ],
+      "underlyingLiquidity": [
+        "Hyperliquid",
+        "Aster",
+        "Lighter",
+        "Uniswap spot"
+      ],
+      "builderFee": "0.02%",
+      "focus": "Web app to compare the same market across venues, then trade from one screen, with a hosted MCP server for your own AI agent. Builder fee: 0.02% on agent orders (drops with 30 day volume to 0%), 0% on manual trades, 0% for life for S+ waitlist members",
+      "url": "https://trade.compi.ai"
     }
   ]
 }
