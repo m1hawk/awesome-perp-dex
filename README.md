@@ -135,6 +135,7 @@ Filter interactively on the [web page](https://m1hawk.github.io/awesome-perp-dex
 | **[Hyperdash](https://hyperdash.com)** | `Copy Trading`, `Pro Terminal` | Hyperliquid | Tracks profitable Hyperliquid wallets, open positions, and direct copy trading (`+0.05%` fee) |
 | **[Copin.io](https://app.copin.io)** | `Copy Trading`, `Aggregator` | Hyperliquid, GMX, dYdX, Kwenta | Analyzes trader win rates across multiple perp DEXs and mirrors positions automatically |
 | **[PVP.trade](https://pvp.trade)** | `Telegram Bot`, `Copy Trading` | Hyperliquid | Telegram group-chat perp bot with one-click copy/counter-trade and group leaderboards |
+| **[DarkTrade](https://darktrade.ai)** | `Copy Trading` | Hyperliquid | Web app to copy one open trade or a tracked whale's future trades on your own account (`+0.05%` fee) |
 | **[VOOI](https://vooi.io)** | `Aggregator` | Hyperliquid, Orderly, Ostium, GMX, KiloEx | Routes perp orders across multiple DEXs from one unified balance without manual bridging |
 | **[MUX Protocol](https://app.mux.network)** | `Aggregator` | MUX Pool, GMX, Gains Network | Compares liquidity pools across Arbitrum and other EVM chains to pick the lowest-cost route |
 | **[LogX](https://app.logx.trade)** | `Aggregator`, `Orderly Broker` | Orderly Network, Cross-Chain | Multi-chain perp router and trading frontend backed by Orderly and external liquidity |
