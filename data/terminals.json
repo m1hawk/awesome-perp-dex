@@ -354,6 +354,19 @@
       "url": "https://pvp.trade"
     },
     {
+      "id": "darktrade",
+      "name": "DarkTrade",
+      "tags": [
+        "Copy Trading"
+      ],
+      "underlyingLiquidity": [
+        "Hyperliquid"
+      ],
+      "builderFee": "0.050%",
+      "focus": "Web app to copy one open trade or a tracked whale's future trades on your own account (+0.05% fee)",
+      "url": "https://darktrade.ai"
+    },
+    {
       "id": "vooi",
       "name": "VOOI",
       "tags": [
