@@ -555,6 +555,19 @@
       "builderFee": "Builder Code",
       "focus": "Browser-based market-making and delta-neutral bot across Hyperliquid HIP-3, Lighter, and RWA perp DEXs using trade-only keys",
       "url": "https://sypherscore.com/vesper"
+    },
+    {
+      "id": "chasr",
+      "name": "Chasr",
+      "tags": [
+        "Copy Trading"
+      ],
+      "underlyingLiquidity": [
+        "Hyperliquid"
+      ],
+      "builderFee": "0.025%",
+      "focus": "Web app to copy or fade traders by hand or automatically, with a free demo (+0.025% fee)",
+      "url": "https://chasr.trade"
     }
   ]
 }
