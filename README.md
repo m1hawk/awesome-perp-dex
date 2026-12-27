@@ -105,7 +105,7 @@ Desktop execution terminals (`MetaScalp`, `Moonbot`, `Insilico`) and copy/pair t
 
 ---
 
-## Trading Terminals, Apps & Wallets (38 Tools)
+## Trading Terminals, Apps & Wallets (39 Tools)
 
 Filter interactively on the [web page](https://m1hawk.github.io/awesome-perp-dex/#terminals) or locally via CLI (`node tools/compare-venues.mjs --terminals --tag "Agent Trading"`).
 
@@ -149,6 +149,7 @@ Filter interactively on the [web page](https://m1hawk.github.io/awesome-perp-dex
 | **[Phantom](https://phantom.com)** | `Wallet Perps`, `Mobile` | Hyperliquid | Built-in perps tab inside Phantom wallet; largest wallet trader base (`+0.05%` extra fee) |
 | **[MetaMask](https://metamask.io)** | `Wallet Perps`, `Mobile` | Hyperliquid | In-wallet perp trading routed to Hyperliquid (`+0.10%` extra fee per side) |
 | **[Trust Wallet](https://trustwallet.com)** | `Wallet Perps`, `Mobile` | Hyperliquid | In-wallet perp trading inside Trust Wallet (`+0.10%` extra fee per side) |
+| **[Chasr](https://chasr.trade)** | `Copy Trading` | Hyperliquid | Web app to copy or fade traders by hand or automatically, with a free demo (`+0.025%` fee) |
 
 > Run [`tools/check-builder-fee.mjs`](./tools/check-builder-fee.mjs) to check what extra builder fee cap your wallet has approved for any frontend.
 
