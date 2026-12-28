@@ -82,6 +82,21 @@
       "url": "https://dexari.com"
     },
     {
+      "id": "feel-cash",
+      "name": "Feel.cash",
+      "tags": [
+        "Mobile"
+      ],
+      "underlyingLiquidity": [
+        "Hyperliquid"
+      ],
+      "builderFee": "0.05%",
+      "focus": "Stock perps by company on web, iOS and Android. The extra fee does not apply to TWAPs or closes while perps are paused.",
+      "url": "https://feel.cash/",
+      "asOf": "2026-12-28",
+      "source": "https://docs.feel.cash/perps/fees-and-funding#trading-fee"
+    },
+    {
       "id": "legend",
       "name": "Legend",
       "tags": [
