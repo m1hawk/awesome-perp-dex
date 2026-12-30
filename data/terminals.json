@@ -555,6 +555,19 @@
       "builderFee": "Builder Code",
       "focus": "Browser-based market-making and delta-neutral bot across Hyperliquid HIP-3, Lighter, and RWA perp DEXs using trade-only keys",
       "url": "https://sypherscore.com/vesper"
+    },
+    {
+      "id": "mira",
+      "name": "Mira",
+      "tags": [
+        "Agent Trading"
+      ],
+      "underlyingLiquidity": [
+        "Hyperliquid"
+      ],
+      "builderFee": "up to 0.100%",
+      "focus": "AI-first on-chain intelligence that turns consistent traders into strategies you build into a portfolio, run from your own account (up to +0.1% fee)",
+      "url": "https://mirafinance.xyz"
     }
   ]
 }

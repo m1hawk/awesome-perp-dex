@@ -105,7 +105,7 @@ Desktop execution terminals (`MetaScalp`, `Moonbot`, `Insilico`) and copy/pair t
 
 ---
 
-## Trading Terminals, Apps & Wallets (38 Tools)
+## Trading Terminals, Apps & Wallets (39 Tools)
 
 Filter interactively on the [web page](https://m1hawk.github.io/awesome-perp-dex/#terminals) or locally via CLI (`node tools/compare-venues.mjs --terminals --tag "Agent Trading"`).
 
@@ -145,6 +145,7 @@ Filter interactively on the [web page](https://m1hawk.github.io/awesome-perp-dex
 | **[Cod3x](https://cod3x.org)** | `Agent Trading`, `Pro Terminal` | Hyperliquid, Multi-Chain | Low-code terminal for building and running event-triggered automated perp strategies |
 | **[Giza](https://gizatech.xyz)** | `Agent Trading` | Hyperliquid, EVM DeFi | Automated trading agents using scoped session keys (trade-only, no withdrawal rights) |
 | **[Vesper by SypherScore](https://sypherscore.com/vesper)** | `Agent Trading` | Hyperliquid, Lighter, Ondo Perps, Multi-DEX | Browser-based market-making and delta-neutral bot across Hyperliquid HIP-3, Lighter, and RWA perp DEXs using trade-only keys |
+| **[Mira](https://mirafinance.xyz)** | `Agent Trading` | Hyperliquid | AI-first on-chain intelligence that turns consistent traders into strategies you build into a portfolio, run from your own account (up to `+0.1%` fee) |
 | **[Rabby Wallet](https://rabby.io)** | `Wallet Perps` | Hyperliquid | Built-in Hyperliquid perps inside Rabby browser/mobile wallet (`+0.04%` extra fee) |
 | **[Phantom](https://phantom.com)** | `Wallet Perps`, `Mobile` | Hyperliquid | Built-in perps tab inside Phantom wallet; largest wallet trader base (`+0.05%` extra fee) |
 | **[MetaMask](https://metamask.io)** | `Wallet Perps`, `Mobile` | Hyperliquid | In-wallet perp trading routed to Hyperliquid (`+0.10%` extra fee per side) |
