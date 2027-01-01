@@ -206,6 +206,7 @@ npm run ranking
 - **[DefiLlama Perps](https://defillama.com/perps)** — 24h/7d/30d trading volume, open interest, and protocol revenue across 200+ perp DEXs.
 - **[CoinGlass](https://www.coinglass.com/)** — Aggregated open interest, cross-exchange funding heatmaps, and liquidation clusters.
 - **[Coinalyze](https://coinalyze.net/)** — Perpetual futures charts with aggregated OI, CVD, liquidations, and funding history.
+- **[ArbTide](https://arbtide.com/funding-rates)** — Funding rates normalized to 8h and APR across 35 CEXs and perp DEXs, with long/short pairs shown after taker fees.
 - **[Velo Data](https://velo.xyz/)** — Funding rate curves, futures basis, and OI comparisons across CEXs and top DEXs.
 - **[Laevitas](https://app.laevitas.ch/)** — Perpetual funding spreads and crypto options analytics.
 - **[Token Terminal](https://tokenterminal.com/)** — Protocol fee revenue and valuation metrics for DeFi derivatives.
