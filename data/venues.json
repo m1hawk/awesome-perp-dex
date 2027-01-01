@@ -292,6 +292,24 @@
       "rwaSupport": "Crypto & prediction markets",
       "docsUrl": "https://docs.drift.trade",
       "url": "https://app.drift.trade"
+    },
+    {
+      "id": "ours",
+      "name": "Ours",
+      "subCategory": "Oracle Pool (Permissionless)",
+      "architecture": "BNB Smart Chain Mainnet Pyth-oracle perpetuals with 1-tx permissionless market creation (OLP/OLV)",
+      "settlement": "BNB Smart Chain (USDC)",
+      "makerFee": "0.0200%",
+      "takerFee": "0.0350%",
+      "feeNotes": "0.02% OI-balancing / 0.035% standard position fee (0% profit fee), or optional 2.5 bps spread-only mode; T+1 anti-wash Loss Mining",
+      "baseFees": "0.0200%–0.0350% (or 2.5 bps spread mode)",
+      "volume30dUsd": null,
+      "volume30dDisplay": "N/A",
+      "latency": "BSC block confirmation + Pyth pull oracle",
+      "fundingInterval": "1h",
+      "rwaSupport": "24/7 XAU Gold + BTC, ETH, BNB, SOL (2x–50x)",
+      "docsUrl": "https://oursperp.gitbook.io/ours-documentation/",
+      "url": "https://ours.meme"
     }
   ]
 }

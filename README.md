@@ -65,6 +65,7 @@ Two things worth knowing before picking a frontend:
 | **[Paradex](https://app.paradex.trade)** | Orderbook (ZK) | Starknet Appchain (USDC) | `0.0000%` | `0.0000%` | **`$147.3M`** | Continuous | `0%` / `0%` on Retail UI; Pro API `-0.005%–0.003%` / `0.02%–0.03%` | [Docs](https://docs.paradex.trade) |
 | **[Ostium](https://app.ostium.io)** | RWA Pool | Arbitrum One (USDC) | `0.0300%` | `0.0600%` | **`$137.5M`** | Rollover | `0.03%–0.10%` open fee by asset (`$0` close) + `$0.10` oracle fee & rollover | [Docs](https://ostium-labs.gitbook.io/ostium-docs) |
 | **[Drift Protocol](https://app.drift.trade)** | Hybrid CLOB + Pool | Solana | `-0.0020%` | `0.0350%` | **`$11.6M`** | 1h | Base tier pays `-0.002%` maker rebate; taker `0.035%–0.10%` by market | [Docs](https://docs.drift.trade) |
+| **[Ours](https://ours.meme)** | Oracle Pool (Permissionless) | BNB Smart Chain (USDC) | `0.0200%` | `0.0350%` | `N/A` | 1h | `0.02%` OI-balancing / `0.035%` standard (`0%` profit fee) or `2.5 bps` spread mode; 1-tx permissionless market creation (OLP/OLV), 24/7 XAU Gold + BTC/ETH/BNB/SOL up to `50x` | [Docs](https://oursperp.gitbook.io/ours-documentation/) |
 
 ---
 
